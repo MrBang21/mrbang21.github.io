@@ -717,7 +717,7 @@ ul.tags {
 <header>
 	<h1><span>MrBang21</span> / research more, learn more.</h1>
 	<p>This is a curated collection of peer-reviewed scientific studies, medical ethics statements, legal filings, and educational resources examining foreskin anatomy and the harms of non-therapeutic infant circumcision.</p>
-	<p>Start typing anywhere to filter by keyword, author, country, or source type (e.g., <em>keratinization</em>, <em>Frisch</em>, <em>Denmark</em>, <em>DOI</em>)—or tap any tag chip on a card to explore related research.</p>
+	<p>Start typing anywhere to filter by keyword, author, country, or source type (e.g., <em>keratinization</em>, <em>Frisch</em>, <em>Denmark</em>, <em>DOI</em>) or tap any tag chip on a card to explore related research.</p>
 	<div class="toolbar">
 		<p id="status" class="status-line" role="status" aria-live="polite">Loading sources…</p>
 		<button type="button" id="open-search" class="quick-search-btn" aria-label="Search sources">
@@ -846,7 +846,7 @@ class ResearchCatalog {
 			}
 		} catch (err) {
 			console.error('Error loading data.json:', err);
-			dom.status.textContent = 'Could not load data.json — verify file path and JSON syntax.';
+			dom.status.textContent = 'Could not load data.json - verify file path and JSON syntax.';
 		}
 	}
 
