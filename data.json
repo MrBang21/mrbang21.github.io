@@ -2,6 +2,7 @@
 	"personal": [
 		{
 			"link": "/human/",
+			"type": "Project",
 			"name": "Human Sensory Atlas",
 			"desc": "An interactive database and visual exploration of human sensory anatomy.",
 			"glyphs": [
@@ -18,6 +19,7 @@
 		},
 		{
 			"link": "/testimonies/",
+			"type": "Project",
 			"name": "Circumcision Testimonies",
 			"desc": "A collection of testimonies from people who have been circumcised or affected by circumcision.",
 			"glyphs": [
@@ -33,6 +35,7 @@
 		},
 		{
 			"link": "https://mrbang21.github.io/Global_Circumcision_Debates_and_Religious_Opposition.html",
+			"type": "Project",
 			"name": "Circumcision vs Religion",
 			"desc": "Global Circumcision Debates and Religious Opposition.",
 			"glyphs": [
@@ -50,6 +53,7 @@
 		},
 		{
 			"link": "/beskyt-barnet/",
+			"type": "Law",
 			"name": "Beskyt Barnet",
 			"desc": "Privat udarbejdet lovforslag om beskyttelse af mindreåriges kønsorganer mod ikke-terapeutiske irreversible indgreb.",
 			"glyphs": [
@@ -65,6 +69,7 @@
 		},
 		{
 			"link": "https://x.com/MrBang21",
+			"type": "Social",
 			"name": "@MrBang21",
 			"desc": "Follow me on X for the latest updates and social content.",
 			"glyphs": [
@@ -81,8 +86,9 @@
 	"medical": [
 		{
 			"link": "https://doi.org/10.1111/andr.70118",
+			"type": "DOI",
 			"name": "The sensory penis",
-			"desc": "Comprehensive immunohistological and ontogenetic exploration of penile innervation",
+			"desc": "Comprehensive immunohistological and ontogenetic exploration of penile innervation.",
 			"glyphs": [
 				"T",
 				"S",
@@ -99,6 +105,7 @@
 		},
 		{
 			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8450466/",
+			"type": "PMC",
 			"name": "Meissner's corpuscles in male prepuce",
 			"desc": "Histological study confirming high density of tactile receptors in the human foreskin.",
 			"glyphs": [
@@ -115,9 +122,10 @@
 			"class": []
 		},
 		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/17378847/",
-			"name": "Fine-touch pressure thresholds in the adult penis",
-			"desc": "Study showing highest sensitivity in foreskin regions",
+			"link": "https://doi.org/10.1111/j.1464-410x.2006.06685.x",
+			"type": "DOI",
+			"name": "Fine-touch pressure thresholds in the adult penis (Sorrells et al., 2007)",
+			"desc": "Semmes-Weinstein monofilament mapping showing the foreskin's ridged band is the most sensitive region of the penis and the circumcised glans is less sensitive.",
 			"glyphs": [
 				"F",
 				"T",
@@ -127,14 +135,16 @@
 			"tags": [
 				"sensitivity",
 				"foreskin",
+				"keratinization",
 				"neuroanatomy"
 			],
 			"class": []
 		},
 		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/8800902/",
-			"name": "The prepuce: specialized mucosa (PubMed)",
-			"desc": "PubMed listing describing the anatomy, histology, and functions of the prepuce.",
+			"link": "https://doi.org/10.1046/j.1464-410x.1996.85023.x",
+			"type": "DOI",
+			"name": "The prepuce: specialized mucosa of the penis and its loss to circumcision (Taylor et al., 1996)",
+			"desc": "Histological autopsy study identifying the richly innervated ridged band and specialized erogenous mucosa removed by circumcision.",
 			"glyphs": [
 				"P",
 				"S",
@@ -143,14 +153,34 @@
 			"tags": [
 				"prepuce",
 				"anatomy",
-				"pubmed"
+				"ridged band",
+				"loss"
 			],
 			"class": []
 		},
 		{
-			"link": "https://cirp.org/library/anatomy/cold-mcgrath/?form=MG0AV3",
+			"link": "https://doi.org/10.1046/j.1464-410x.1999.0830s1034.x",
+			"type": "DOI",
+			"name": "The prepuce: Anatomy, histology, and mucosal protection (Cold & Taylor, 1999)",
+			"desc": "Landmark anatomical review showing how the intact prepuce maintains the glans as an internal moist mucosal organ.",
+			"glyphs": [
+				"C",
+				"T",
+				"P"
+			],
+			"tags": [
+				"prepuce",
+				"anatomy",
+				"mucosa",
+				"keratinization"
+			],
+			"class": []
+		},
+		{
+			"link": "https://cirp.org/library/anatomy/cold-mcgrath/",
+			"type": "Study",
 			"name": "Anatomy and histology of prepuce in primates",
-			"desc": "Comparative anatomical study of penile and clitoral prepuce histology.",
+			"desc": "Comparative anatomical study of penile and clitoral prepuce histology across nonhuman primates and humans.",
 			"glyphs": [
 				"A",
 				"H",
@@ -164,24 +194,99 @@
 			"class": []
 		},
 		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/8800902/",
-			"name": "Anatomical basis of male circumcision",
-			"desc": "Highlights structures removed during circumcision",
+			"link": "https://doi.org/10.1111/j.1464-410x.2011.10364.x",
+			"type": "DOI",
+			"name": "Clinical elicitation of the penilo-cavernosus reflex in circumcised men (Podnar, 2011)",
+			"desc": "Neurological testing demonstrating measurable desensitization of the exposed glans in circumcised and chronically retracted men.",
 			"glyphs": [
-				"A",
-				"B",
-				"M",
-				"C"
+				"P",
+				"C",
+				"R"
 			],
 			"tags": [
-				"anatomy",
-				"circumcision",
-				"loss"
+				"neurology",
+				"glans",
+				"sensitivity",
+				"reflex"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1111/j.1464-410x.2012.11761.x",
+			"type": "DOI",
+			"name": "Male circumcision decreases penile sensitivity (Bronselaer et al., 2013)",
+			"desc": "Large cohort study (n=1,369) showing lower glans sexual pleasure, lower orgasm intensity, and greater effort required for orgasm in circumcised men.",
+			"glyphs": [
+				"M",
+				"C",
+				"D",
+				"P"
+			],
+			"tags": [
+				"sensitivity",
+				"glans",
+				"sexual function",
+				"evidence"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1111/j.1464-410x.2006.06646.x",
+			"type": "DOI",
+			"name": "The effect of male circumcision on sexuality (Kim & Pang, 2007)",
+			"desc": "Before-and-after study of adult circumcision reporting decreased masturbatory pleasure in 48% of men and greater masturbatory difficulty in 63%.",
+			"glyphs": [
+				"K",
+				"P",
+				"E",
+				"S"
+			],
+			"tags": [
+				"sexuality",
+				"sensitivity",
+				"adult circumcision"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1038/s41443-022-00553-9",
+			"type": "DOI",
+			"name": "Psychological, psychosocial, and psychosexual aspects of penile circumcision (Tye & Sardi, 2022)",
+			"desc": "Peer-reviewed review in International Journal of Impotence Research detailing psychosexual harms, body distress, and restoration motives.",
+			"glyphs": [
+				"T",
+				"S",
+				"P",
+				"A"
+			],
+			"tags": [
+				"psychosexual",
+				"psychology",
+				"sensitivity"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1177/2041731418812613",
+			"type": "DOI",
+			"name": "Decellularized human foreskin scaffold for foreskin reconstruction (Purpura et al., 2018)",
+			"desc": "Journal of Tissue Engineering study reviewing glans keratinization and developing regenerative scaffolds to restore preputial function.",
+			"glyphs": [
+				"F",
+				"T",
+				"E",
+				"R"
+			],
+			"tags": [
+				"keratinization",
+				"regeneration",
+				"tissue engineering"
 			],
 			"class": []
 		},
 		{
 			"link": "https://lakeerieintact.org/16functions.html",
+			"type": "Article",
 			"name": "16+ Functions of the Foreskin",
 			"desc": "Detailed breakdown of immunological, erogenous, and mechanical functions of the foreskin.",
 			"glyphs": [
@@ -197,60 +302,10 @@
 			"class": []
 		},
 		{
-			"link": "http://www.savingsons.org/2015/09/foreskin-and-its-16-functions-not-just.html?m=1",
-			"name": "Saving Sons: 16+ Functions of Foreskin",
-			"desc": "Educational article explaining that the foreskin is a complex functional organ, not 'just skin'.",
-			"glyphs": [
-				"S",
-				"S",
-				"F"
-			],
-			"tags": [
-				"foreskin",
-				"functions",
-				"education"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/23374102/",
-			"name": "Male circumcision decreases penile sensitivity",
-			"desc": "Large-scale study comparing intact vs circumcised sensitivity",
-			"glyphs": [
-				"M",
-				"C",
-				"D",
-				"P"
-			],
-			"tags": [
-				"sensitivity",
-				"sexual function",
-				"evidence"
-			],
-			"class": []
-		},
-		{
-			"link": "https://ugeskriftet.dk/dmj/male-circumcision-does-not-result-inferior-perceived-male-sexual-function-systematic-review",
-			"name": "DMJ: Circumcision and perceived sexual function",
-			"desc": "2016 Danish Medical Journal systematic review of 38 studies (Shabanzadeh, D\u00fcring & Frimodt-M\u00f8ller). Authors conclude the hypothesis of inferior perceived male sexual function after circumcision was not supported.",
-			"glyphs": [
-				"D",
-				"M",
-				"J",
-				"S"
-			],
-			"tags": [
-				"denmark",
-				"dmj",
-				"sexual function",
-				"systematic review"
-			],
-			"class": []
-		},
-		{
 			"link": "https://www.researchgate.net/publication/227011336_Physical_Effects_of_Circumcision",
+			"type": "Study",
 			"name": "Physical Effects of Circumcision",
-			"desc": "ResearchGate publication reviewing physical changes and tissue loss following circumcision.",
+			"desc": "Book chapter reviewing physical changes, keratinization, and tissue loss following circumcision.",
 			"glyphs": [
 				"P",
 				"E",
@@ -259,14 +314,15 @@
 			"tags": [
 				"physical",
 				"tissue loss",
-				"researchgate"
+				"keratinization"
 			],
 			"class": []
 		},
 		{
-			"link": "https://www.mdpi.com/2563-6499/4/3/231",
+			"link": "https://doi.org/10.3390/siuj4030037",
+			"type": "DOI",
 			"name": "Glans Ischemia after Circumcision",
-			"desc": "Case analysis and review of ischemic complications of the glans penis post-circumcision.",
+			"desc": "Case analysis and review of severe ischemic complications of the glans penis post-circumcision (SIUJ / MDPI).",
 			"glyphs": [
 				"G",
 				"I",
@@ -280,40 +336,59 @@
 			"class": []
 		},
 		{
-			"link": "https://bjui-journals.onlinelibrary.wiley.com/doi/10.1046/j.1464-410x.1999.0830s1079.x",
-			"name": "O'Hara & O'Hara study",
-			"desc": "Original BJU International article on female partner sexual enjoyment.",
+			"link": "https://doi.org/10.1046/j.1464-410x.1999.0830s1079.x",
+			"type": "DOI",
+			"name": "The effect of male circumcision on the sexual enjoyment of the female partner (O'Hara & O'Hara, 1999)",
+			"desc": "BJU International study finding women report reduced vaginal orgasm and increased dryness and discomfort with circumcised partners.",
 			"glyphs": [
-				"W",
 				"O",
-				"H"
+				"H",
+				"O"
 			],
 			"tags": [
 				"female experience",
-				"wiley",
+				"lubrication",
 				"sexual function"
 			],
 			"class": []
 		},
 		{
-			"link": "https://www.scribd.com/document/337531260/O-Hara-O-Hara-The-effect-of-male-circumcision-on-the-sexual-enjoyment-of-the-female-partner-pdf",
-			"name": "O'Hara & O'Hara study (Scribd)",
-			"desc": "Female partners report reduced sexual satisfaction with circumcised men (Scribd PDF)",
+			"link": "https://doi.org/10.1046/j.1464-410x.2003.04316.x",
+			"type": "DOI",
+			"name": "Effects of male circumcision on female arousal and orgasm (Bensley & Boyle, 2003)",
+			"desc": "Peer-reviewed study investigating sexual function, arousal, and pleasure in female partners of circumcised men.",
 			"glyphs": [
-				"O",
-				"H",
-				"O",
-				"S"
+				"E",
+				"F",
+				"A"
 			],
 			"tags": [
 				"female experience",
-				"sexual satisfaction",
-				"bjui"
+				"orgasm",
+				"arousal"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.3138/cjhs.242-A6",
+			"type": "DOI",
+			"name": "Impact of male circumcision status on sexual partners (Bossio et al., 2015)",
+			"desc": "Canadian Journal of Human Sexuality study assessing partner perception and sexual satisfaction.",
+			"glyphs": [
+				"I",
+				"M",
+				"C"
+			],
+			"tags": [
+				"female experience",
+				"partners",
+				"sexuality"
 			],
 			"class": []
 		},
 		{
 			"link": "https://karetrip.com/blogs/disadvantages-of-male-circumcision-to-a-woman",
+			"type": "Article",
 			"name": "Disadvantages of Male Circumcision to a Woman",
 			"desc": "Article outlining the physiological and lubricative impact of male circumcision on female partners.",
 			"glyphs": [
@@ -329,74 +404,85 @@
 			"class": []
 		},
 		{
-			"link": "https://www.academia.edu/11851529/Effects_of_male_circumcision_on_female_arousal_and_orgasm",
-			"name": "Effects of circumcision on female arousal and orgasm",
-			"desc": "Academia study investigating sexual function and pleasure in female partners of circumcised men.",
-			"glyphs": [
-				"E",
-				"F",
-				"A"
-			],
-			"tags": [
-				"female experience",
-				"orgasm",
-				"arousal"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.cirp.org/library/sex_function/bensley1/",
-			"name": "Effects of circumcision on female arousal (CIRP)",
-			"desc": "CIRP library entry detailing findings on female sexual satisfaction and discomfort during intercourse.",
-			"glyphs": [
-				"C",
-				"F",
-				"A"
-			],
-			"tags": [
-				"female experience",
-				"cirp",
-				"orgasm"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.researchgate.net/publication/279958426_You_either_have_it_or_you_don't_The_impact_of_male_circumcision_status_on_sexual_partners",
-			"name": "Impact of male circumcision status on sexual partners",
-			"desc": "ResearchGate study assessing partner perception, pain, and sexual quality of life.",
+			"link": "https://doi.org/10.1093/ije/dyr104",
+			"type": "DOI",
+			"name": "Male circumcision and sexual function in men and women (Frisch et al., 2011)",
+			"desc": "Danish national survey (IJE) finding higher orgasm difficulties in circumcised men and higher dyspareunia and unfulfilled needs in female partners.",
 			"glyphs": [
 				"I",
-				"M",
-				"C"
+				"J",
+				"E",
+				"D"
 			],
 			"tags": [
-				"female experience",
-				"partners",
-				"researchgate"
+				"denmark",
+				"frisch",
+				"sexual function",
+				"dyspareunia"
 			],
 			"class": []
 		},
 		{
-			"link": "https://academic.oup.com/smoa/article/7/2/145/6956488?login=false",
-			"name": "Women's preferences across cultures (Oxford)",
-			"desc": "Systematic review in Sexual Medicine on sexual preferences and outcomes across cultures.",
+			"link": "https://doi.org/10.1093/ije/dyr181",
+			"type": "DOI",
+			"name": "Authors' Response: Denmark survey on sexual function (Frisch, 2012)",
+			"desc": "International Journal of Epidemiology response defending study methodology and findings against pro-circumcision critiques.",
 			"glyphs": [
-				"W",
-				"P",
-				"S",
-				"M"
+				"I",
+				"J",
+				"E",
+				"R"
 			],
 			"tags": [
-				"female experience",
-				"oxford",
-				"systematic review"
+				"frisch",
+				"ije",
+				"denmark"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1007/s10654-021-00809-6",
+			"type": "DOI",
+			"name": "Non-therapeutic male circumcision in infancy or childhood and risk of HIV and STIs (Frisch & Simonsen, 2021)",
+			"desc": "European Journal of Epidemiology nationwide Danish cohort study (n=810,719) showing no protection against HIV or STIs.",
+			"glyphs": [
+				"E",
+				"J",
+				"E",
+				"H"
+			],
+			"tags": [
+				"denmark",
+				"epidemiology",
+				"hiv",
+				"sti"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1016/j.surge.2016.11.002",
+			"type": "DOI",
+			"name": "Meatal stenosis and urethral strictures after non-therapeutic circumcision (Frisch & Simonsen, 2018)",
+			"desc": "Nationwide Danish register study in The Surgeon demonstrating drastically increased meatal stenosis and urethral stricture risk.",
+			"glyphs": [
+				"M",
+				"S",
+				"U",
+				"S"
+			],
+			"tags": [
+				"denmark",
+				"meatal stenosis",
+				"urethral",
+				"complications"
 			],
 			"class": []
 		},
 		{
 			"link": "https://www.ssi.dk/aktuelt/nyheder/2021/omskaring-beskytter-ikke-drenge-mod-sexsygdomme-senere-i-livet",
+			"type": "Report",
 			"name": "SSI: Circumcision does not protect against STDs",
-			"desc": "Danish Statens Serum Institut concludes no protective effect later in life",
+			"desc": "Danish Statens Serum Institut summary concluding non-therapeutic circumcision offers no protective effect against STIs.",
 			"glyphs": [
 				"S",
 				"S",
@@ -413,8 +499,9 @@
 		},
 		{
 			"link": "https://laeger.dk/foreninger/laegeforeningen/etik/omskaering-af-drenge-uden-medicinsk-indikation",
+			"type": "Policy",
 			"name": "Danish Medical Association ethics statement",
-			"desc": "Opposes non-therapeutic circumcision of boys",
+			"desc": "Lægeforeningen states non-therapeutic circumcision of boys under 18 is ethically unacceptable.",
 			"glyphs": [
 				"D",
 				"M",
@@ -429,8 +516,9 @@
 		},
 		{
 			"link": "https://stps.dk/sundhedsfaglig/ansvar-og-retningslinjer/sundhedsfaglig-vejledning/ikke-terapeutisk-omskaering-af-drenge",
+			"type": "Policy",
 			"name": "STPS guideline on non-therapeutic circumcision",
-			"desc": "Official Danish health authority guidance",
+			"desc": "Official Danish Patient Safety Authority clinical and regulatory guidance.",
 			"glyphs": [
 				"S",
 				"T",
@@ -446,8 +534,9 @@
 		},
 		{
 			"link": "https://cdn1.gopublic.dk/stps/media/9093/C08D154EE830415BBEA6EB17669979BC.pdf",
+			"type": "Policy",
 			"name": "STPS non-therapeutic circumcision document (PDF)",
-			"desc": "Danish Patient Safety Authority clinical and regulatory guideline for male circumcision.",
+			"desc": "Full Danish Patient Safety Authority regulatory PDF document for male circumcision.",
 			"glyphs": [
 				"S",
 				"T",
@@ -463,8 +552,9 @@
 		},
 		{
 			"link": "https://www.dr.dk/nyheder/indland/laeger-kalder-omskaering-lemlaestelse",
+			"type": "News",
 			"name": "Danish doctors call circumcision mutilation",
-			"desc": "Public statements from Danish physicians",
+			"desc": "Public statements from Danish physicians condemning non-therapeutic cutting of children.",
 			"glyphs": [
 				"D",
 				"D",
@@ -480,8 +570,9 @@
 		},
 		{
 			"link": "https://videnskab.dk/krop-sundhed/dansk-studie-nej-omskaering-af-drengeboern-beskytter-ikke-mod-hiv-og-sexsygdomme/",
+			"type": "News",
 			"name": "Videnskab.dk: No HIV protection",
-			"desc": "Danish science coverage rejecting HIV protection claim",
+			"desc": "Danish science journalism coverage refuting HIV and STI protection claims.",
 			"glyphs": [
 				"V",
 				"N",
@@ -497,6 +588,7 @@
 		},
 		{
 			"link": "https://videnskab.dk/krop-sundhed/omskaering-af-maend-giver-daarligt-sexliv/",
+			"type": "News",
 			"name": "Videnskab.dk: Circumcision impairs sex life",
 			"desc": "Danish report on national cohort data linking male circumcision to higher rates of sexual dysfunction.",
 			"glyphs": [
@@ -513,8 +605,9 @@
 		},
 		{
 			"link": "https://ugeskriftet.dk/nyhed/laeger-omskaering-er-lemlaestelse",
+			"type": "Article",
 			"name": "Ugeskriftet: Circumcision is mutilation",
-			"desc": "Danish medical journal debate",
+			"desc": "Danish Medical Journal debate on medical ethics and bodily integrity.",
 			"glyphs": [
 				"U",
 				"C",
@@ -530,8 +623,9 @@
 		},
 		{
 			"link": "https://jordemoderforeningen.dk/tidsskriftsartikel/rituel-omskaring-af-drenge/",
+			"type": "Policy",
 			"name": "Jordemoderforeningen: Ritual circumcision",
-			"desc": "Danish Midwives Association position paper on infant male circumcision.",
+			"desc": "Danish Midwives Association position paper opposing infant male circumcision.",
 			"glyphs": [
 				"J",
 				"R",
@@ -545,142 +639,25 @@
 			"class": []
 		},
 		{
-			"link": "https://link.springer.com/article/10.1007/s10654-021-00809-6",
-			"name": "Denmark nationwide cohort study on HIV & STIs",
-			"desc": "European Journal of Epidemiology national study showing no protection against HIV/STIs in Denmark.",
+			"link": "https://dsr.dk/sygeplejeetisk-raad/sygeplejeetiske-dilemmaer-og-holdninger/omskaering-af-drenge/",
+			"type": "Policy",
+			"name": "Danish Nurses Council on Circumcision",
+			"desc": "Statement from the Danish Nursing Ethical Council opposing non-therapeutic male circumcision.",
 			"glyphs": [
-				"E",
-				"J",
-				"E",
-				"D"
-			],
-			"tags": [
-				"denmark",
-				"epidemiology",
-				"hiv",
-				"sti"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.sciencedirect.com/science/article/pii/S1479666X16301792",
-			"name": "Meatal stenosis and urethral strictures in Denmark",
-			"desc": "ScienceDirect nationwide register study demonstrating increased urethral risk following non-therapeutic circumcision.",
-			"glyphs": [
-				"S",
 				"D",
-				"M",
-				"S"
+				"N",
+				"C"
 			],
 			"tags": [
 				"denmark",
-				"meatal stenosis",
-				"urethral"
-			],
-			"class": []
-		},
-		{
-			"link": "https://vbn.aau.dk/da/publications/cultural-background-non-therapeutic-circumcision-and-the-risk-of-",
-			"name": "Aalborg University urethral stricture research portal",
-			"desc": "Research repository listing for two nationwide cohort studies on non-therapeutic circumcision risks.",
-			"glyphs": [
-				"A",
-				"A",
-				"U"
-			],
-			"tags": [
-				"denmark",
-				"aalborg",
-				"urethral"
-			],
-			"class": []
-		},
-		{
-			"link": "https://academic.oup.com/ije/article-abstract/40/5/1367/658163",
-			"name": "Denmark survey on circumcision & sexual function (Oxford)",
-			"desc": "Cross-sectional survey in IJE analyzing male and female sexual parameters in Denmark.",
-			"glyphs": [
-				"I",
-				"J",
-				"E",
-				"D"
-			],
-			"tags": [
-				"denmark",
-				"oxford",
-				"sexual function"
-			],
-			"class": []
-		},
-		{
-			"link": "https://academic.oup.com/ije/article-abstract/41/1/312/647866?redirectedFrom=fulltext",
-			"name": "Authors' Response: Denmark survey on sexual function",
-			"desc": "International Journal of Epidemiology response defending study methodology and findings.",
-			"glyphs": [
-				"I",
-				"J",
-				"E",
-				"R"
-			],
-			"tags": [
-				"oxford",
-				"ije",
-				"denmark"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/21672947/",
-			"name": "PubMed: Male circumcision & sexual function (Frisch)",
-			"desc": "PubMed reference for Morten Frisch's Danish cross-sectional population study.",
-			"glyphs": [
-				"P",
-				"M",
-				"F"
-			],
-			"tags": [
-				"pubmed",
-				"frisch",
-				"sexual function"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.medscape.com/viewarticle/753060",
-			"name": "Medscape: Male circumcision & sexual function (Part 1)",
-			"desc": "Medscape article reviewing clinical evidence on circumcision and male/female sexual function.",
-			"glyphs": [
-				"M",
-				"S",
-				"P",
-				"1"
-			],
-			"tags": [
-				"medscape",
-				"sexual function",
-				"review"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.medscape.com/viewarticle/753060_3",
-			"name": "Medscape: Male circumcision & sexual function (Part 3)",
-			"desc": "Page 3 of Medscape's comprehensive review on sexual sensitivity and satisfaction.",
-			"glyphs": [
-				"M",
-				"S",
-				"P",
-				"3"
-			],
-			"tags": [
-				"medscape",
-				"sexual function",
-				"review"
+				"nurses",
+				"ethics"
 			],
 			"class": []
 		},
 		{
 			"link": "https://cphpost.dk/2021-10-13/news/danish-research-debunks-widespread-circumcision-myth/",
+			"type": "News",
 			"name": "Danish research debunks circumcision myth",
 			"desc": "Copenhagen Post article covering Danish studies refuting protective claims.",
 			"glyphs": [
@@ -696,7 +673,26 @@
 			"class": []
 		},
 		{
+			"link": "https://cphpost.dk/2017-01-04/news/danish-research-circumcision-can-damage-male-urinary-tract/",
+			"type": "News",
+			"name": "Circumcision urinary tract damage",
+			"desc": "Copenhagen Post report on Danish register findings regarding meatal stenosis and urinary tract harm.",
+			"glyphs": [
+				"C",
+				"U",
+				"T",
+				"D"
+			],
+			"tags": [
+				"urinary",
+				"damage",
+				"denmark"
+			],
+			"class": []
+		},
+		{
 			"link": "https://www.huffpost.com/entry/denmarks-29000-doctors-declare-circumcision-of-healthy_b_58753ec1e4b08052400ee6b3",
+			"type": "News",
 			"name": "Denmark doctors declare circumcision ethically unacceptable",
 			"desc": "HuffPost article on 29,000 Danish physicians condemning non-therapeutic infant circumcision.",
 			"glyphs": [
@@ -713,8 +709,9 @@
 		},
 		{
 			"link": "https://www.guttmacher.org/journals/ipsrh/2009/09/circumcision-does-not-directly-reduce-likelihood-male-female-hiv-transmission",
-			"name": "Guttmacher: No direct HIV reduction",
-			"desc": "Finds no direct protection male-to-female",
+			"type": "Report",
+			"name": "Guttmacher: No direct male-to-female HIV reduction",
+			"desc": "Summary of Ugandan randomized trial showing no protection—and potential increased risk—for female partners.",
 			"glyphs": [
 				"G",
 				"N",
@@ -723,14 +720,16 @@
 			],
 			"tags": [
 				"hiv",
-				"epidemiology"
+				"epidemiology",
+				"female experience"
 			],
 			"class": []
 		},
 		{
 			"link": "https://www.reuters.com/article/us-aids-circumcision/circumcision-does-not-affect-hiv-in-u-s-men-study-idUSN0345545120071204/",
-			"name": "Reuters: No effect in US men",
-			"desc": "Circumcision does not affect HIV rates",
+			"type": "News",
+			"name": "Reuters: No HIV effect in US men",
+			"desc": "CDC study report finding circumcision does not reduce HIV infection risk among American men.",
 			"glyphs": [
 				"R",
 				"N",
@@ -745,8 +744,9 @@
 		},
 		{
 			"link": "https://pubmed.ncbi.nlm.nih.gov/25942703/",
+			"type": "PubMed",
 			"name": "HIV acquisition risk during heterosexual intercourse: Meta-analysis",
-			"desc": "PubMed meta-analysis examining HIV acquisition risks for both males and females.",
+			"desc": "Meta-analysis examining baseline per-act HIV acquisition risks in heterosexual intercourse.",
 			"glyphs": [
 				"M",
 				"A",
@@ -761,9 +761,10 @@
 			"class": []
 		},
 		{
-			"link": "https://www.auajournals.org/doi/10.1097/JU.0000000000002234",
-			"name": "Circumcision and HIV risk in Ontario, Canada",
-			"desc": "Journal of Urology study showing no significant HIV reduction associated with circumcision in Canada.",
+			"link": "https://doi.org/10.1097/JU.0000000000002234",
+			"type": "DOI",
+			"name": "Circumcision and HIV risk in Ontario, Canada (Nayan et al., 2022)",
+			"desc": "Journal of Urology population cohort study (n=569,950) showing no difference in HIV risk between circumcised and intact men in Canada.",
 			"glyphs": [
 				"J",
 				"U",
@@ -779,8 +780,9 @@
 		},
 		{
 			"link": "https://pubmed.ncbi.nlm.nih.gov/35373731/",
+			"type": "PubMed",
 			"name": "HIV prevalence in Lesotho & circumcision",
-			"desc": "PubMed analysis showing changing or non-protective relationships between HIV and circumcision in Lesotho.",
+			"desc": "Peer-reviewed analysis showing non-protective relationships between HIV prevalence and circumcision in Lesotho.",
 			"glyphs": [
 				"P",
 				"M",
@@ -795,9 +797,10 @@
 			"class": []
 		},
 		{
-			"link": "https://www.cambridge.org/core/journals/journal-of-biosocial-science/article/abs/ageincidence-and-prevalence-of-hiv-among-intact-and-circumcised-men-an-analysis-of-phia-surveys-in-southern-africa/CAA7E7BD5A9844F41C6B7CC3573B9E50",
-			"name": "Age-incidence and prevalence of HIV in Southern Africa",
-			"desc": "Journal of Biosocial Science PHIA survey analysis comparing intact vs circumcised men.",
+			"link": "https://doi.org/10.1017/S0021932022000189",
+			"type": "DOI",
+			"name": "Age-incidence and prevalence of HIV in Southern Africa (Garenne, 2023)",
+			"desc": "Journal of Biosocial Science PHIA survey analysis comparing intact vs circumcised men in Southern Africa.",
 			"glyphs": [
 				"C",
 				"U",
@@ -812,9 +815,10 @@
 			"class": []
 		},
 		{
-			"link": "https://www.cambridge.org/core/journals/journal-of-biosocial-science/article/abs/voluntary-medical-male-circumcision-and-hiv-in-zambia-expectations-and-observations/D606CCCCF1CE606D2AFD606A91A5F662",
-			"name": "Voluntary male circumcision & HIV in Zambia",
-			"desc": "Cambridge study evaluating expectations versus observational data on VMMC programs in Zambia.",
+			"link": "https://doi.org/10.1017/S0021932021000237",
+			"type": "DOI",
+			"name": "Voluntary male circumcision & HIV in Zambia (Garenne & Matthews, 2022)",
+			"desc": "Journal of Biosocial Science study evaluating expectations versus real-world survey data on VMMC programs in Zambia.",
 			"glyphs": [
 				"C",
 				"U",
@@ -831,8 +835,9 @@
 		},
 		{
 			"link": "https://malawi24.com/2015/07/25/malawian-circumcised-men-most-likely-to-be-infected-by-hiv-research-shows/",
-			"name": "Malawian circumcised men most likely infected by HIV",
-			"desc": "Malawi 24 report on local research demonstrating higher HIV infection rates in circumcised men.",
+			"type": "News",
+			"name": "Malawian circumcised men more likely infected by HIV",
+			"desc": "Malawi 24 report on national demographic health data showing higher HIV rates among circumcised men.",
 			"glyphs": [
 				"M",
 				"2",
@@ -847,9 +852,10 @@
 			"class": []
 		},
 		{
-			"link": "https://allafrica.com/stories/201409030508.html",
+			"link": "https://web.archive.org/web/20140912165512/http://allafrica.com/stories/201409030508.html",
+			"type": "News",
 			"name": "Uganda: Circumcision promoting risky behavior",
-			"desc": "AllAfrica report highlighting risk compensation following circumcision campaigns in Uganda.",
+			"desc": "Archived AllAfrica report highlighting behavioral risk compensation following circumcision campaigns in Uganda.",
 			"glyphs": [
 				"A",
 				"A",
@@ -864,26 +870,10 @@
 			"class": []
 		},
 		{
-			"link": "https://web.archive.org/web/20140912165512/http://allafrica.com/stories/201409030508.html",
-			"name": "Uganda risky behavior report (Wayback Archive)",
-			"desc": "Archived news report detailing behavioral risk compensation post-circumcision in Uganda.",
-			"glyphs": [
-				"W",
-				"A",
-				"U",
-				"R"
-			],
-			"tags": [
-				"archive",
-				"uganda",
-				"risk compensation"
-			],
-			"class": []
-		},
-		{
 			"link": "https://www.theguardian.com/commentisfree/2014/aug/25/male-circumcision-ceremonies-death-deformity-africa",
+			"type": "News",
 			"name": "Death and deformity caused by circumcision in Africa",
-			"desc": "Guardian article by Ally Fogg addressing severe injuries and fatalities from ritual circumcision.",
+			"desc": "Guardian article by Ally Fogg addressing severe injuries and fatalities from circumcision.",
 			"glyphs": [
 				"G",
 				"A",
@@ -898,9 +888,10 @@
 			"class": []
 		},
 		{
-			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5345479/",
-			"name": "How the circumcision solution in Africa increases HIV",
-			"desc": "PMC paper arguing that mass VMMC campaigns lead to increased transmission through risk compensation and surgical transmission.",
+			"link": "https://doi.org/10.1177/2158244017691790",
+			"type": "DOI",
+			"name": "How the circumcision solution in Africa will increase HIV infections (Van Howe & Storms)",
+			"desc": "Peer-reviewed analysis arguing mass VMMC campaigns increase HIV transmission via risk compensation and non-sexual transmission.",
 			"glyphs": [
 				"P",
 				"M",
@@ -910,14 +901,15 @@
 			"tags": [
 				"africa",
 				"hiv",
-				"pmc"
+				"vmmc"
 			],
 			"class": []
 		},
 		{
 			"link": "https://www.doctorsopposingcircumcision.org/for-professionals/alleged-medical-benefits/hivaids/",
+			"type": "Policy",
 			"name": "Doctors Opposing Circumcision: HIV/AIDS position",
-			"desc": "DOC assessment refuting claims that circumcision is an effective HIV prevention strategy.",
+			"desc": "Clinical assessment refuting claims that circumcision is an effective or ethical HIV prevention strategy.",
 			"glyphs": [
 				"D",
 				"O",
@@ -933,8 +925,9 @@
 		},
 		{
 			"link": "https://www.haaretz.com/2013-06-10/ty-article/.premium/hiv-cases-in-israel-hit-record-high/0000017f-f5cc-d47e-a37f-fdfc1cd10000",
+			"type": "News",
 			"name": "New HIV cases in Israel hit record high",
-			"desc": "Haaretz report documenting rising HIV infection rates in a universally circumcised population.",
+			"desc": "Haaretz report documenting rising HIV infection rates in a nearly universally circumcised population.",
 			"glyphs": [
 				"H",
 				"I",
@@ -950,8 +943,9 @@
 		},
 		{
 			"link": "https://pubmed.ncbi.nlm.nih.gov/20595141/",
+			"type": "PubMed",
 			"name": "Circumcision among MSM in Scotland",
-			"desc": "PubMed study demonstrating no HIV prevention benefit of circumcision among men who have sex with men.",
+			"desc": "Peer-reviewed study demonstrating no HIV prevention benefit of circumcision among men who have sex with men.",
 			"glyphs": [
 				"P",
 				"M",
@@ -967,8 +961,9 @@
 		},
 		{
 			"link": "https://pubmed.ncbi.nlm.nih.gov/21934567/",
+			"type": "PubMed",
 			"name": "Circumcision among MSM in London",
-			"desc": "PubMed UK study concluding circumcision is an unlikely strategy for MSM HIV prevention.",
+			"desc": "UK study concluding circumcision is an ineffective strategy for MSM HIV prevention.",
 			"glyphs": [
 				"P",
 				"M",
@@ -984,8 +979,9 @@
 		},
 		{
 			"link": "https://pubmed.ncbi.nlm.nih.gov/20168206/",
+			"type": "PubMed",
 			"name": "Circumcision status & HIV among MSM (Vaccine Trial Reanalysis)",
-			"desc": "PubMed reanalysis of Phase III HIV vaccine clinical trial data showing no protection for MSM.",
+			"desc": "Reanalysis of Phase III HIV vaccine clinical trial data showing no protection for circumcised MSM.",
 			"glyphs": [
 				"P",
 				"M",
@@ -1000,9 +996,10 @@
 			"class": []
 		},
 		{
-			"link": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/1870232",
-			"name": "JAMA Pediatrics complications study",
-			"desc": "Documents risks in infant circumcision",
+			"link": "https://doi.org/10.1001/jamapediatrics.2014.369",
+			"type": "DOI",
+			"name": "JAMA Pediatrics circumcision adverse events study (El Bcheraoui et al., 2014)",
+			"desc": "Large US hospital and clinic study documenting adverse events and dramatically higher complication rates after the neonatal period.",
 			"glyphs": [
 				"J",
 				"P",
@@ -1011,48 +1008,34 @@
 			],
 			"tags": [
 				"complications",
-				"infant"
+				"infant",
+				"jama"
 			],
 			"class": []
 		},
 		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/33545206/",
-			"name": "Systematic review of circumcision complications (PubMed)",
-			"desc": "Meta-regression and systematic review quantifying surgical, post-operative, and anatomical complications.",
+			"link": "https://doi.org/10.1016/j.urology.2021.01.041",
+			"type": "DOI",
+			"name": "Systematic review of non-therapeutic circumcision complications (Shabanzadeh et al., 2021)",
+			"desc": "Meta-regression and systematic review in Urology quantifying surgical, post-operative, and anatomical complications.",
 			"glyphs": [
-				"P",
-				"M",
+				"U",
 				"S",
+				"R",
 				"C"
 			],
 			"tags": [
 				"complications",
 				"meta-analysis",
-				"pubmed"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.sciencedirect.com/science/article/abs/pii/S0090429521001138",
-			"name": "Circumcision complications review (ScienceDirect)",
-			"desc": "ScienceDirect publication analyzing complication rates across surgical techniques.",
-			"glyphs": [
-				"S",
-				"D",
-				"C",
-				"R"
-			],
-			"tags": [
-				"complications",
-				"sciencedirect",
 				"urology"
 			],
 			"class": []
 		},
 		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/10893633/",
-			"name": "Penile adhesions after neonatal circumcision",
-			"desc": "PubMed study documenting high incidence of post-circumcision skin bridges and adhesions.",
+			"link": "https://doi.org/10.1046/j.1464-410x.2000.00566.x",
+			"type": "DOI",
+			"name": "Penile adhesions after neonatal circumcision (Ponsky et al., 2000)",
+			"desc": "BJU International study documenting high incidence of post-circumcision skin bridges and penile adhesions.",
 			"glyphs": [
 				"P",
 				"A",
@@ -1068,8 +1051,9 @@
 		},
 		{
 			"link": "https://www.internationaljournalssrg.org/IJMS/paper-details?Id=120",
+			"type": "Study",
 			"name": "Evaluation of antibiotic use post-circumcision",
-			"desc": "Study in International Journal of Medical Sciences on antibiotic practices and infection complications.",
+			"desc": "Study in International Journal of Medical Sciences on post-circumcision infection complications.",
 			"glyphs": [
 				"I",
 				"J",
@@ -1084,25 +1068,10 @@
 			"class": []
 		},
 		{
-			"link": "https://cphpost.dk/2017-01-04/news/danish-research-circumcision-can-damage-male-urinary-tract/",
-			"name": "Circumcision urinary tract damage",
-			"desc": "Danish research findings",
-			"glyphs": [
-				"C",
-				"U",
-				"T",
-				"D"
-			],
-			"tags": [
-				"urinary",
-				"damage"
-			],
-			"class": []
-		},
-		{
 			"link": "https://www.aafp.org/pubs/afp/issues/2011/0215/p409.html",
+			"type": "Policy",
 			"name": "UTI diagnosis and treatment in children (AAFP)",
-			"desc": "American Academy of Family Physicians guide addressing pediatric urinary tract health.",
+			"desc": "American Academy of Family Physicians clinical guide on standard non-surgical pediatric UTI management.",
 			"glyphs": [
 				"A",
 				"A",
@@ -1117,43 +1086,29 @@
 			"class": []
 		},
 		{
-			"link": "https://adc.bmj.com/content/90/8/771.2",
-			"name": "Atoms | Archives of Disease in Childhood",
-			"desc": "BMJ article evaluating clinical claims regarding UTI prevention and foreskin care.",
+			"link": "https://doi.org/10.1136/adc.2004.070656",
+			"type": "DOI",
+			"name": "Circumcision for the prevention of urinary tract infection in boys: A systematic review (Singh-Grewal et al., 2005)",
+			"desc": "Archives of Disease in Childhood systematic review calculating 111 circumcisions needed to prevent 1 UTI, concluding net clinical benefit is absent in normal boys.",
 			"glyphs": [
 				"A",
 				"D",
 				"C",
-				"B"
+				"U"
 			],
 			"tags": [
 				"bmj",
 				"uti",
+				"systematic review",
 				"pediatrics"
 			],
 			"class": []
 		},
 		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/15890696/",
-			"name": "Systematic review of circumcision for UTI prevention",
-			"desc": "PubMed review assessing randomized trials and observational studies on UTI claims.",
-			"glyphs": [
-				"P",
-				"M",
-				"U",
-				"T"
-			],
-			"tags": [
-				"uti",
-				"systematic review",
-				"pubmed"
-			],
-			"class": []
-		},
-		{
 			"link": "https://patient.info/mens-health/penis-problems/phimosis-and-paraphimosis",
-			"name": "Phimosis and Paraphimosis: Symptoms and Treatment",
-			"desc": "Patient.info medical guide advocating conservative non-surgical treatments for tight foreskins.",
+			"type": "Article",
+			"name": "Phimosis and Paraphimosis: Conservative Treatment",
+			"desc": "Patient.info clinical guide advocating non-surgical topical and stretching treatments for tight foreskins.",
 			"glyphs": [
 				"P",
 				"I",
@@ -1169,8 +1124,9 @@
 		},
 		{
 			"link": "https://www.nhs.uk/conditions/phimosis/",
+			"type": "Policy",
 			"name": "Tight foreskin (phimosis) - NHS",
-			"desc": "Official NHS guidance explaining normal foreskin development and non-surgical options.",
+			"desc": "Official UK NHS guidance explaining normal developmental non-retractability and foreskin-preserving treatments.",
 			"glyphs": [
 				"N",
 				"H",
@@ -1186,8 +1142,9 @@
 		},
 		{
 			"link": "https://www.topdoctors.co.uk/medical-articles/foreskin-problems-an-expert-s-guide/",
+			"type": "Article",
 			"name": "Top Doctors: Foreskin problems expert guide",
-			"desc": "Medical guide discussing physiological phimosis vs pathological conditions and modern treatments.",
+			"desc": "Medical guide distinguishing normal physiological phimosis from pathological conditions and outlining conservative care.",
 			"glyphs": [
 				"T",
 				"D",
@@ -1203,8 +1160,9 @@
 		},
 		{
 			"link": "https://factbasedurology.com/penis-anatomy/circumcision-difference/",
+			"type": "Article",
 			"name": "Fact Based Urology: Circumcision anatomical differences",
-			"desc": "Detailed anatomical overview comparing circumcised and uncircumcised penile structures.",
+			"desc": "Detailed anatomical overview comparing intact and circumcised penile structures.",
 			"glyphs": [
 				"F",
 				"B",
@@ -1220,8 +1178,9 @@
 		},
 		{
 			"link": "https://pubmed.ncbi.nlm.nih.gov/33678182/",
+			"type": "PubMed",
 			"name": "German hospital routine data on circumcision & alternatives",
-			"desc": "PubMed analysis of German nationwide hospital data regarding non-surgical management of phimosis.",
+			"desc": "Analysis of German nationwide data regarding conservative management of phimosis versus surgery.",
 			"glyphs": [
 				"G",
 				"H",
@@ -1236,43 +1195,10 @@
 			"class": []
 		},
 		{
-			"link": "https://www.bbc.com/news/world-europe-43111800",
-			"name": "BBC: Circumcision debate Europe",
-			"desc": "Coverage of European controversy",
-			"glyphs": [
-				"B",
-				"C",
-				"D",
-				"E"
-			],
-			"tags": [
-				"media",
-				"europe",
-				"iceland",
-				"politics"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.theguardian.com/society/2026/jan/10/circumcision-classed-as-possible-child-abuse-in-draft-cps-document",
-			"name": "Guardian: Possible child abuse classification",
-			"desc": "Draft CPS document coverage",
-			"glyphs": [
-				"G",
-				"P",
-				"C",
-				"A"
-			],
-			"tags": [
-				"uk",
-				"policy"
-			],
-			"class": []
-		},
-		{
 			"link": "https://cps.ca/en/documents/position/circumcision",
+			"type": "Policy",
 			"name": "CPS statement on newborn male circumcision",
-			"desc": "Canadian Paediatric Society finds no medical need for routine circumcision",
+			"desc": "Canadian Paediatric Society concludes it does not recommend routine circumcision of newborn males.",
 			"glyphs": [
 				"C",
 				"P",
@@ -1287,8 +1213,9 @@
 		},
 		{
 			"link": "https://www.knmg.nl/advies-richtlijnen/dossiers/jongensbesnijdenis",
-			"name": "KNMG standpoint on circumcision",
-			"desc": "Royal Dutch Medical Association calls for a deterrent policy on non-therapeutic circumcision",
+			"type": "Policy",
+			"name": "KNMG viewpoint on non-therapeutic circumcision",
+			"desc": "Royal Dutch Medical Association declares non-therapeutic circumcision a violation of children's rights and calls for a strong deterrent policy.",
 			"glyphs": [
 				"K",
 				"N",
@@ -1303,450 +1230,10 @@
 			"class": []
 		},
 		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/22089602/",
-			"name": "Male circumcision and sexual function",
-			"desc": "Frisch study showing associations between circumcision and sexual difficulties",
-			"glyphs": [
-				"M",
-				"C",
-				"S",
-				"F"
-			],
-			"tags": [
-				"sexual function",
-				"frisch",
-				"evidence"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.youtube.com/watch?v=mEoJKCOGjho",
-			"name": "Circumcision & sexual difficulties (Morten Frisch Video)",
-			"desc": "YouTube lecture by Dr. Morten Frisch on epidemiological findings regarding sexual function.",
-			"glyphs": [
-				"Y",
-				"T",
-				"M",
-				"F"
-			],
-			"tags": [
-				"video",
-				"frisch",
-				"sexual function"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.youtube.com/watch?v=qJd--9xvenE",
-			"name": "Is Circumcision Healthy? (YouTube)",
-			"desc": "Educational video analysis reviewing the medical literature on male circumcision.",
-			"glyphs": [
-				"Y",
-				"T",
-				"I",
-				"C"
-			],
-			"tags": [
-				"video",
-				"education",
-				"health"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/9057731/",
-			"name": "Effect of neonatal circumcision on vaccination pain",
-			"desc": "PubMed study demonstrating altered infant pain response during vaccinations post-circumcision.",
-			"glyphs": [
-				"P",
-				"M",
-				"N",
-				"P"
-			],
-			"tags": [
-				"pain",
-				"trauma",
-				"vaccination"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7702013/",
-			"name": "Neonatal circumcision & adult socio-affective processing",
-			"desc": "PMC study linking infant circumcision trauma to long-term neurological and affective changes.",
-			"glyphs": [
-				"P",
-				"M",
-				"S",
-				"A"
-			],
-			"tags": [
-				"trauma",
-				"neurology",
-				"affective"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4530408/",
-			"name": "Ritual circumcision & autism spectrum disorder risk",
-			"desc": "National Danish cohort study in PMC exploring early stress response and ASD risk.",
-			"glyphs": [
-				"P",
-				"M",
-				"C",
-				"A"
-			],
-			"tags": [
-				"denmark",
-				"autism",
-				"trauma"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/22114254/",
-			"name": "Pain, trauma and psychosexual sequelae of circumcision",
-			"desc": "PubMed article detailing immediate surgical pain, psychological trauma, and adult sequelae.",
-			"glyphs": [
-				"P",
-				"M",
-				"P",
-				"T"
-			],
-			"tags": [
-				"pain",
-				"trauma",
-				"psychosexual"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/27790295/",
-			"name": "Psychological and sexual effects in adult males",
-			"desc": "PubMed study investigating long-term psychological impacts and erectile function.",
-			"glyphs": [
-				"P",
-				"M",
-				"P",
-				"S"
-			],
-			"tags": [
-				"psychology",
-				"erectile function",
-				"pubmed"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5416669/",
-			"name": "Circumcision & glucocorticoids accumulation study",
-			"desc": "PMC research assessing long-term biological stress markers and trauma symptoms.",
-			"glyphs": [
-				"P",
-				"M",
-				"C",
-				"G"
-			],
-			"tags": [
-				"stress",
-				"cortisol",
-				"trauma"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pubmed.ncbi.nlm.nih.gov/17155977/",
-			"name": "Effect of male circumcision on sexuality",
-			"desc": "PubMed entry for Kim et al. investigating sexual function changes post-circumcision.",
-			"glyphs": [
-				"P",
-				"M",
-				"E",
-				"S"
-			],
-			"tags": [
-				"pubmed",
-				"sexuality",
-				"sensitivity"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.scirp.org/journal/paperinformation?paperid=55727",
-			"name": "Short-Term Trauma and Long-Term Psychosexual Harm",
-			"desc": "SCIRP paper analyzing surgical shock, infant pain perception, and psychosexual outcomes.",
-			"glyphs": [
-				"S",
-				"C",
-				"I",
-				"R"
-			],
-			"tags": [
-				"scirp",
-				"trauma",
-				"psychosexual"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.scirp.org/journal/paperinformation?paperid=55256",
-			"name": "Critical Comment on Morris and Krieger (2013)",
-			"desc": "SCIRP critique challenging flawed meta-analyses that downplay sexual harm.",
-			"glyphs": [
-				"S",
-				"C",
-				"C",
-				"M"
-			],
-			"tags": [
-				"scirp",
-				"critique",
-				"sensitivity"
-			],
-			"class": []
-		},
-		{
-			"link": "https://archive.md/2022.08.02-211456/https://circumcision.org/circumcision-permanently-alters-the-brain/",
-			"name": "Circumcision Permanently Alters the Brain",
-			"desc": "Archived article from Circumcision Resource Center on MRI evidence of altered brain responses to pain.",
-			"glyphs": [
-				"C",
-				"P",
-				"A",
-				"B"
-			],
-			"tags": [
-				"brain",
-				"neurology",
-				"pain"
-			],
-			"class": []
-		},
-		{
-			"link": "https://circumcision.org/psychological-effects/",
-			"name": "Psychological Effects \u2013 Circumcision Resource Center",
-			"desc": "Resource overview covering post-traumatic stress, trust issues, and emotional impact.",
-			"glyphs": [
-				"P",
-				"E",
-				"C",
-				"R"
-			],
-			"tags": [
-				"psychology",
-				"ptsd",
-				"crc"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.academia.edu/6395137/Adding_Insult_to_Injury_Acquisition_of_Erectile_Dysfunction_from_Circumcision?rhid=38720237973&swp=rr-rw-wc-25577623&nav_from=32f5e6e8-402a-4e4a-902b-b2b687834867",
-			"name": "Erectile Dysfunction from Circumcision (Academia.edu)",
-			"desc": "Academic paper investigating vascular and mechanical mechanisms linking circumcision to ED.",
-			"glyphs": [
-				"A",
-				"I",
-				"E",
-				"D"
-			],
-			"tags": [
-				"erectile dysfunction",
-				"academia",
-				"mechanisms"
-			],
-			"class": []
-		},
-		{
-			"link": "https://evidencebasedbirth.com/evidence-and-ethics-on-circumcision/",
-			"name": "Evidence and Ethics on: Circumcision (EBB)",
-			"desc": "Evidence Based Birth meta-summary reviewing medical evidence, pain management, and parental choice.",
-			"glyphs": [
-				"E",
-				"B",
-				"B",
-				"E"
-			],
-			"tags": [
-				"evidence",
-				"ethics",
-				"birth"
-			],
-			"class": []
-		},
-		{
-			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3139859/",
-			"name": "Male circumcision & penile cancer: systematic review",
-			"desc": "PMC meta-analysis evaluating hygiene vs surgical interventions in penile cancer epidemiology.",
-			"glyphs": [
-				"P",
-				"M",
-				"P",
-				"C"
-			],
-			"tags": [
-				"penile cancer",
-				"meta-analysis",
-				"pmc"
-			],
-			"class": []
-		},
-		{
-			"link": "https://cancerstatisticscenter.cancer.org/",
-			"name": "Cancer Statistics Center - American Cancer Society",
-			"desc": "ACS statistical database tracking cancer incidence, including penile and genitourinary cancers.",
-			"glyphs": [
-				"A",
-				"C",
-				"S",
-				"C"
-			],
-			"tags": [
-				"cancer",
-				"statistics",
-				"acs"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.cdc.gov/sti-statistics/annual/",
-			"name": "CDC STI Surveillance Report 2024",
-			"desc": "Provisional CDC epidemiological surveillance data on STI prevalence in the United States.",
-			"glyphs": [
-				"C",
-				"D",
-				"C",
-				"S"
-			],
-			"tags": [
-				"cdc",
-				"sti",
-				"surveillance"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.ecdc.europa.eu/en/sexually-transmitted-infections",
-			"name": "ECDC: Sexually transmitted infections in Europe",
-			"desc": "European Centre for Disease Prevention and Control surveillance portal for STI trends.",
-			"glyphs": [
-				"E",
-				"C",
-				"D",
-				"C"
-			],
-			"tags": [
-				"ecdc",
-				"sti",
-				"europe"
-			],
-			"class": []
-		},
-		{
-			"link": "https://onlinedoctor.superdrug.com/std-us-eu.html",
-			"name": "Prevalence of STDs Across US and Europe (Superdrug)",
-			"desc": "Comparative analysis of STD rates between highly circumcised (US) and largely intact (European) populations.",
-			"glyphs": [
-				"S",
-				"D",
-				"U",
-				"E"
-			],
-			"tags": [
-				"std",
-				"comparison",
-				"europe",
-				"usa"
-			],
-			"class": []
-		},
-		{
-			"link": "https://jme.bmj.com/content/non-therapeutic-circumcision-problem-advocacy-based-medicine",
-			"name": "Problem of advocacy-based medicine",
-			"desc": "Journal of Medical Ethics paper arguing against non-therapeutic circumcision and highlighting advocacy masquerading as science.",
-			"glyphs": [
-				"P",
-				"A",
-				"B",
-				"M"
-			],
-			"tags": [
-				"ethics",
-				"jme",
-				"critique"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.darboninstitute.org/physical_harms_of_circumcision_paper_by_dr_john_warren",
-			"name": "Physical harms of circumcision",
-			"desc": "Darbon Institute paper by Dr. John Warren detailing the anatomical damage and functional loss caused by circumcision.",
-			"glyphs": [
-				"P",
-				"H",
-				"O",
-				"C"
-			],
-			"tags": [
-				"harms",
-				"physical",
-				"anatomy"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.psychologytoday.com/us/blog/moral-landscapes/201501/circumcisions-psychological-damage",
-			"name": "Circumcision's Psychological Damage",
-			"desc": "Psychology Today article discussing the trauma, pain, and lasting psychological effects of infant circumcision.",
-			"glyphs": [
-				"C",
-				"P",
-				"D"
-			],
-			"tags": [
-				"psychology",
-				"trauma",
-				"pain"
-			],
-			"class": []
-		},
-		{
-			"link": "https://jewishcircumcision.org/circumcision-a-source-of-jewish-pain/",
-			"name": "Circumcision: A Source of Jewish Pain",
-			"desc": "Exploration of the psychological trauma and ethical conflicts experienced by Jewish individuals regarding milah.",
-			"glyphs": [
-				"C",
-				"S",
-				"J",
-				"P"
-			],
-			"tags": [
-				"jewish",
-				"trauma",
-				"ethics"
-			],
-			"class": []
-		},
-		{
-			"link": "https://dsr.dk/sygeplejeetisk-raad/sygeplejeetiske-dilemmaer-og-holdninger/omskaering-af-drenge/",
-			"name": "Danish Nurses Council on Circumcision",
-			"desc": "Statement from the Danish Nurses Organization concerning the ethical dilemma and position on male circumcision.",
-			"glyphs": [
-				"D",
-				"N",
-				"C"
-			],
-			"tags": [
-				"denmark",
-				"nurses",
-				"ethics"
-			],
-			"class": []
-		},
-		{
-			"link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3883017/",
-			"name": "Nordic Ombudsmen & Pediatricians Statement",
-			"desc": "Joint statement from Nordic Ombudsmen for Children and pediatric experts arguing for the right of boys to decide for themselves.",
+			"link": "https://doi.org/10.1111/apa.12510",
+			"type": "DOI",
+			"name": "Nordic Ombudsmen & Pediatricians Joint Statement",
+			"desc": "Acta Paediatrica joint statement from all Nordic Children's Ombudsmen and pediatric authorities arguing boys must decide for themselves.",
 			"glyphs": [
 				"N",
 				"O",
@@ -1763,8 +1250,9 @@
 		},
 		{
 			"link": "https://legeforeningen.no/",
+			"type": "Policy",
 			"name": "Norwegian Medical Association",
-			"desc": "Norway's doctors' union formally opposes routine circumcision of boys, advocating age limits.",
+			"desc": "Norway's doctors' union formally opposes routine circumcision of boys, advocating statutory age limits.",
 			"glyphs": [
 				"N",
 				"M",
@@ -1779,14 +1267,430 @@
 			"class": []
 		},
 		{
-			"link": "https://www.tandfonline.com/doi/full/10.1080/17441692.2016.1184292",
-			"name": "Public health measure assessment in developed countries",
-			"desc": "Critical assessment of recent evidence in Taylor & Francis regarding infant circumcision in developed nations.",
+			"link": "https://www.youtube.com/watch?v=mEoJKCOGjho",
+			"type": "Video",
+			"name": "Circumcision & sexual difficulties (Morten Frisch Lecture)",
+			"desc": "Video lecture by Prof. Morten Frisch presenting epidemiological findings regarding circumcision and sexual dysfunction.",
 			"glyphs": [
+				"Y",
 				"T",
-				"F",
+				"M",
+				"F"
+			],
+			"tags": [
+				"video",
+				"frisch",
+				"sexual function"
+			],
+			"class": []
+		},
+		{
+			"link": "https://www.youtube.com/watch?v=qJd--9xvenE",
+			"type": "Video",
+			"name": "Is Circumcision Healthy? (YouTube)",
+			"desc": "Educational video analysis reviewing the medical literature on male circumcision.",
+			"glyphs": [
+				"Y",
+				"T",
+				"I",
+				"C"
+			],
+			"tags": [
+				"video",
+				"education",
+				"health"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1016/S0140-6736(96)10332-9",
+			"type": "DOI",
+			"name": "Effect of neonatal circumcision on pain response during subsequent routine vaccination (Taddio et al., 1997)",
+			"desc": "The Lancet study demonstrating heightened infant pain responses months after neonatal circumcision, suggesting lasting neurological sensitization.",
+			"glyphs": [
+				"L",
+				"N",
+				"P",
+				"T"
+			],
+			"tags": [
+				"pain",
+				"trauma",
+				"vaccination",
+				"lancet"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1016/j.heliyon.2020.e05566",
+			"type": "DOI",
+			"name": "Neonatal circumcision & adult socio-affective processing (Miani et al., 2020)",
+			"desc": "Heliyon study linking early-life circumcision to altered attachment, stress resilience, and socio-affective processing in adulthood.",
+			"glyphs": [
+				"H",
+				"S",
+				"A",
+				"P"
+			],
+			"tags": [
+				"trauma",
+				"neurology",
+				"affective"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1177/0141076814565942",
+			"type": "DOI",
+			"name": "Ritual circumcision & autism spectrum disorder risk (Frisch & Simonsen, 2015)",
+			"desc": "Journal of the Royal Society of Medicine national Danish cohort study exploring early pain stress and ASD risk.",
+			"glyphs": [
+				"J",
+				"R",
+				"S",
+				"M"
+			],
+			"tags": [
+				"denmark",
+				"autism",
+				"trauma"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1177/135910530200700310",
+			"type": "DOI",
+			"name": "Male circumcision: Pain, trauma and psychosexual sequelae (Boyle et al., 2002)",
+			"desc": "Journal of Health Psychology study detailing immediate surgical pain, psychological trauma, and adult psychosexual sequelae.",
+			"glyphs": [
+				"J",
+				"H",
+				"P",
+				"T"
+			],
+			"tags": [
+				"pain",
+				"trauma",
+				"psychosexual"
+			],
+			"class": []
+		},
+		{
+			"link": "https://pubmed.ncbi.nlm.nih.gov/27790295/",
+			"type": "PubMed",
+			"name": "Psychological and sexual effects in adult males",
+			"desc": "Peer-reviewed study investigating long-term psychological impacts and erectile function post-circumcision.",
+			"glyphs": [
+				"P",
+				"M",
+				"P",
+				"S"
+			],
+			"tags": [
+				"psychology",
+				"erectile function",
+				"pubmed"
+			],
+			"class": []
+		},
+		{
+			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5416669/",
+			"type": "PMC",
+			"name": "Circumcision & glucocorticoids accumulation study",
+			"desc": "PMC research assessing long-term biological stress markers and trauma symptoms.",
+			"glyphs": [
+				"P",
+				"M",
+				"C",
+				"G"
+			],
+			"tags": [
+				"stress",
+				"cortisol",
+				"trauma"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.4236/asm.2015.52005",
+			"type": "DOI",
+			"name": "Short-Term Trauma and Long-Term Psychosexual Harm",
+			"desc": "Paper analyzing surgical shock, infant pain perception, and long-term psychosexual outcomes.",
+			"glyphs": [
+				"S",
+				"T",
 				"P",
 				"H"
+			],
+			"tags": [
+				"trauma",
+				"psychosexual",
+				"pain"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.4236/asm.2015.52004",
+			"type": "DOI",
+			"name": "Critical Comment on Morris and Krieger (2013)",
+			"desc": "Methodological critique dismantling flawed pro-circumcision reviews that downplay sexual harm.",
+			"glyphs": [
+				"C",
+				"C",
+				"M",
+				"K"
+			],
+			"tags": [
+				"critique",
+				"morris",
+				"sensitivity"
+			],
+			"class": []
+		},
+		{
+			"link": "https://archive.md/2022.08.02-211456/https://circumcision.org/circumcision-permanently-alters-the-brain/",
+			"type": "Article",
+			"name": "Circumcision Permanently Alters the Brain",
+			"desc": "Archived article from Circumcision Resource Center on MRI evidence of altered brain responses to neonatal circumcision pain.",
+			"glyphs": [
+				"C",
+				"P",
+				"A",
+				"B"
+			],
+			"tags": [
+				"brain",
+				"neurology",
+				"pain"
+			],
+			"class": []
+		},
+		{
+			"link": "https://circumcision.org/psychological-effects/",
+			"type": "Article",
+			"name": "Psychological Effects – Circumcision Resource Center",
+			"desc": "Resource overview covering post-traumatic stress, trust issues, and emotional impact.",
+			"glyphs": [
+				"P",
+				"E",
+				"C",
+				"R"
+			],
+			"tags": [
+				"psychology",
+				"ptsd",
+				"crc"
+			],
+			"class": []
+		},
+		{
+			"link": "https://www.academia.edu/6395137/Adding_Insult_to_Injury_Acquisition_of_Erectile_Dysfunction_from_Circumcision",
+			"type": "Study",
+			"name": "Acquisition of Erectile Dysfunction from Circumcision",
+			"desc": "Academic paper investigating neural, vascular, and mechanical mechanisms linking circumcision to ED.",
+			"glyphs": [
+				"A",
+				"I",
+				"E",
+				"D"
+			],
+			"tags": [
+				"erectile dysfunction",
+				"mechanisms",
+				"sexuality"
+			],
+			"class": []
+		},
+		{
+			"link": "https://evidencebasedbirth.com/evidence-and-ethics-on-circumcision/",
+			"type": "Report",
+			"name": "Evidence and Ethics on: Circumcision (EBB)",
+			"desc": "Evidence Based Birth research review covering foreskin anatomy, pain, and bioethics.",
+			"glyphs": [
+				"E",
+				"B",
+				"B",
+				"E"
+			],
+			"tags": [
+				"evidence",
+				"ethics",
+				"birth"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1007/s10552-011-9785-9",
+			"type": "DOI",
+			"name": "Male circumcision & penile cancer: systematic review (Larke et al., 2011)",
+			"desc": "Systematic review and meta-analysis showing penile cancer associations are driven primarily by pathological phimosis rather than intact status.",
+			"glyphs": [
+				"P",
+				"M",
+				"P",
+				"C"
+			],
+			"tags": [
+				"penile cancer",
+				"meta-analysis",
+				"phimosis"
+			],
+			"class": []
+		},
+		{
+			"link": "https://cancerstatisticscenter.cancer.org/",
+			"type": "Report",
+			"name": "Cancer Statistics Center - American Cancer Society",
+			"desc": "ACS statistical database showing the extreme rarity of penile cancer regardless of national circumcision rates.",
+			"glyphs": [
+				"A",
+				"C",
+				"S",
+				"C"
+			],
+			"tags": [
+				"cancer",
+				"statistics",
+				"acs"
+			],
+			"class": []
+		},
+		{
+			"link": "https://www.cdc.gov/sti-statistics/annual/",
+			"type": "Report",
+			"name": "CDC STI Surveillance Report",
+			"desc": "CDC epidemiological surveillance data documenting high US STI rates despite widespread male circumcision.",
+			"glyphs": [
+				"C",
+				"D",
+				"C",
+				"S"
+			],
+			"tags": [
+				"cdc",
+				"sti",
+				"surveillance"
+			],
+			"class": []
+		},
+		{
+			"link": "https://www.ecdc.europa.eu/en/sexually-transmitted-infections",
+			"type": "Report",
+			"name": "ECDC: Sexually transmitted infections in Europe",
+			"desc": "European Centre for Disease Prevention and Control surveillance portal showing lower STI rates in largely intact Europe.",
+			"glyphs": [
+				"E",
+				"C",
+				"D",
+				"C"
+			],
+			"tags": [
+				"ecdc",
+				"sti",
+				"europe"
+			],
+			"class": []
+		},
+		{
+			"link": "https://onlinedoctor.superdrug.com/std-us-eu.html",
+			"type": "Report",
+			"name": "Prevalence of STDs Across US and Europe (Superdrug)",
+			"desc": "Comparative analysis showing higher STD prevalence in the highly circumcised US than in largely intact Europe.",
+			"glyphs": [
+				"S",
+				"D",
+				"U",
+				"E"
+			],
+			"tags": [
+				"std",
+				"comparison",
+				"europe",
+				"usa"
+			],
+			"class": []
+		},
+		{
+			"link": "https://jme.bmj.com/content/non-therapeutic-circumcision-problem-advocacy-based-medicine",
+			"type": "Study",
+			"name": "Non-therapeutic circumcision: Problem of advocacy-based medicine",
+			"desc": "Journal of Medical Ethics paper critiquing non-therapeutic circumcision and pro-circumcision advocacy masquerading as science.",
+			"glyphs": [
+				"P",
+				"A",
+				"B",
+				"M"
+			],
+			"tags": [
+				"ethics",
+				"jme",
+				"critique"
+			],
+			"class": []
+		},
+		{
+			"link": "https://www.darboninstitute.org/physical_harms_of_circumcision_paper_by_dr_john_warren",
+			"type": "Study",
+			"name": "Physical harms of circumcision (Dr. John Warren)",
+			"desc": "Darbon Institute clinical paper detailing the anatomical damage and functional loss caused by circumcision.",
+			"glyphs": [
+				"P",
+				"H",
+				"O",
+				"C"
+			],
+			"tags": [
+				"harms",
+				"physical",
+				"anatomy"
+			],
+			"class": []
+		},
+		{
+			"link": "https://www.psychologytoday.com/us/blog/moral-landscapes/201501/circumcisions-psychological-damage",
+			"type": "Article",
+			"name": "Circumcision's Psychological Damage",
+			"desc": "Psychology Today article by Prof. Darcia Narvaez discussing trauma, pain, and lasting psychological effects of infant circumcision.",
+			"glyphs": [
+				"C",
+				"P",
+				"D"
+			],
+			"tags": [
+				"psychology",
+				"trauma",
+				"pain"
+			],
+			"class": []
+		},
+		{
+			"link": "https://jewishcircumcision.org/circumcision-a-source-of-jewish-pain/",
+			"type": "Article",
+			"name": "Circumcision: A Source of Jewish Pain",
+			"desc": "Exploration of the psychological trauma and ethical opposition to circumcision within Jewish communities.",
+			"glyphs": [
+				"C",
+				"S",
+				"J",
+				"P"
+			],
+			"tags": [
+				"jewish",
+				"trauma",
+				"ethics"
+			],
+			"class": []
+		},
+		{
+			"link": "https://doi.org/10.1080/17441692.2016.1184292",
+			"type": "DOI",
+			"name": "Circumcision as a public health measure in developed countries: Critical assessment (Frisch & Earp, 2016)",
+			"desc": "Global Public Health critical review refuting routine infant circumcision rationales in developed nations.",
+			"glyphs": [
+				"G",
+				"P",
+				"H",
+				"F"
 			],
 			"tags": [
 				"public health",
@@ -1797,8 +1701,9 @@
 		},
 		{
 			"link": "https://www.researchgate.net/publication/398878232_Policy_Paper_Revaluating_Neonatal_Circumcision_as_a_Preventive_Treatment",
+			"type": "Policy",
 			"name": "Revaluating Neonatal Circumcision as Preventive Treatment",
-			"desc": "ResearchGate policy paper questioning the preventive rationale for routine neonatal circumcision.",
+			"desc": "Policy paper challenging the preventive medical rationale for routine neonatal circumcision.",
 			"glyphs": [
 				"P",
 				"P",
@@ -1816,8 +1721,9 @@
 	"politics pressure": [
 		{
 			"link": "https://intactamerica.org/economics-of-circumcision/",
+			"type": "Report",
 			"name": "Economics of Circumcision",
-			"desc": "Analysis of the financial and economic impact of circumcision in the US healthcare system.",
+			"desc": "Analysis of the financial incentives and economic impact of circumcision in the US healthcare system.",
 			"glyphs": [
 				"E",
 				"C"
@@ -1831,8 +1737,9 @@
 		},
 		{
 			"link": "https://pubmed.ncbi.nlm.nih.gov/37343682/",
+			"type": "PubMed",
 			"name": "US Male Circumcision: Trends and Costs",
-			"desc": "Research article on trends and costs of male circumcision in the United States (PubMed 37343682).",
+			"desc": "Research article analyzing hospital billing trends and costs of male circumcision in the United States.",
 			"glyphs": [
 				"U",
 				"S",
@@ -1847,26 +1754,29 @@
 			"class": []
 		},
 		{
-			"link": "https://www.safecirc.com/education-and-articles/how-much-does-circumcision-cost-a-guide-for-parents",
-			"name": "How Much Does Circumcision Cost?",
-			"desc": "Guide for parents on the costs of circumcision procedures in the US healthcare system.",
+			"link": "https://www.bbc.com/news/world-europe-43111800",
+			"type": "News",
+			"name": "BBC: Circumcision debate in Iceland and Europe",
+			"desc": "Coverage of Iceland's proposed ban on non-medical child circumcision and international political pressure.",
 			"glyphs": [
+				"B",
 				"C",
-				"C",
-				"G"
+				"D",
+				"E"
 			],
 			"tags": [
-				"costs",
-				"circumcision",
-				"parents",
-				"guide"
+				"media",
+				"europe",
+				"iceland",
+				"politics"
 			],
 			"class": []
 		},
 		{
 			"link": "https://www.dr.dk/nyheder/politik/tungt-internationalt-pres-paa-danmark-foer-mette-frederiksens-afgoerende-beslutning",
+			"type": "News",
 			"name": "DR: International pressure on Denmark",
-			"desc": "Coverage of foreign pressure regarding circumcision policy",
+			"desc": "Coverage of foreign diplomatic pressure exerted on Denmark regarding its circumcision policy.",
 			"glyphs": [
 				"D",
 				"R"
@@ -1880,8 +1790,9 @@
 		},
 		{
 			"link": "https://www.dr.dk/nyheder/politik/partier-fordoemmer-pres-fra-usa-og-israel-om-omskaering-upassende-utilstedeligt-og",
+			"type": "News",
 			"name": "DR: Parties condemn US and Israel pressure",
-			"desc": "Political reactions in Denmark",
+			"desc": "Danish parliamentary parties condemn US and Israeli interference in Danish child-protection debates.",
 			"glyphs": [
 				"D",
 				"P"
@@ -1894,8 +1805,9 @@
 		},
 		{
 			"link": "https://cphpost.dk/2021-04-20/news/foreign-interference-evidence-points-at-us-and-israeli-meddling-in-danish-circumcision-debate/",
-			"name": "CPH Post: Foreign interference debate",
-			"desc": "Discussion of international involvement",
+			"type": "News",
+			"name": "CPH Post: Foreign interference in Danish debate",
+			"desc": "Reporting on evidence of US and Israeli lobbying in Denmark's parliamentary circumcision debate.",
 			"glyphs": [
 				"C",
 				"P"
@@ -1908,6 +1820,7 @@
 		},
 		{
 			"link": "https://nord.news/2021/04/20/foreign-interference-evidence-points-to-american-and-israeli-interference-in-the-danish-circumcision-debate/",
+			"type": "News",
 			"name": "Nord News: US and Israeli interference in Denmark",
 			"desc": "Detailed reporting on external political pressure exerted on Danish parliamentarians.",
 			"glyphs": [
@@ -1926,6 +1839,7 @@
 		},
 		{
 			"link": "https://pov.international/borgerforslag-omskaering-abent-brev-statsminister/",
+			"type": "Article",
 			"name": "POV International: Open letter to Mette Frederiksen",
 			"desc": "Open letter from US human rights advocates emphasizing child rights and Jewish opposition to forced circumcision.",
 			"glyphs": [
@@ -1943,8 +1857,9 @@
 		},
 		{
 			"link": "https://research-api.cbs.dk/ws/files/101255799/maja_gildin_zuckerman_et_al_the_eternally_rescued_acceptedversion.pdf",
+			"type": "Study",
 			"name": "The Eternally Rescued (CBS Paper)",
-			"desc": "Academic paper analyzing political discourse and foreign pressure surrounding the Danish circumcision debate.",
+			"desc": "Academic paper analyzing political discourse and historical narratives leveraged in the Danish circumcision debate.",
 			"glyphs": [
 				"C",
 				"B",
@@ -1960,8 +1875,9 @@
 		},
 		{
 			"link": "https://www.avisen.dk/folketinget-skal-kigge-paa-forbud-mod-omskaering_517927.aspx",
-			"name": "Avisen.dk: Folketinget to look at ban",
-			"desc": "Danish news coverage on parliamentary citizen proposals seeking a ban on non-consensual circumcision.",
+			"type": "News",
+			"name": "Avisen.dk: Folketinget to examine circumcision ban",
+			"desc": "Danish news coverage on parliamentary citizen proposals seeking an 18-year age limit on non-therapeutic circumcision.",
 			"glyphs": [
 				"A",
 				"V",
@@ -1977,8 +1893,9 @@
 		},
 		{
 			"link": "https://www.retsinformation.dk/eli/retsinfo/2020/9813",
-			"name": "Retsinformation: Omsk\u00e6ringsvejledningen",
-			"desc": "Official Danish government legal text setting requirements for non-therapeutic circumcision.",
+			"type": "Law",
+			"name": "Retsinformation: Omskæringsvejledningen",
+			"desc": "Official Danish legal guideline setting strict medical and registration requirements for non-therapeutic circumcision.",
 			"glyphs": [
 				"R",
 				"E",
@@ -1994,8 +1911,9 @@
 		},
 		{
 			"link": "https://www.ft.dk/samling/20222/lovforslag/L102/bilag/1/2685462.pdf",
+			"type": "Law",
 			"name": "Danish Parliament Bill L102 Hearing Document",
-			"desc": "Official Danish Parliament hearing responses regarding proposed statutory age limits.",
+			"desc": "Official Danish Parliament hearing responses regarding proposed statutory protections.",
 			"glyphs": [
 				"F",
 				"T",
@@ -2010,8 +1928,9 @@
 		},
 		{
 			"link": "https://www.altinget.dk/christiansborg/artikel/lovlig-lemlaestelse-af-drengeboern",
+			"type": "News",
 			"name": "Altinget: Legal mutilation of young boys",
-			"desc": "Political commentary on Altinget discussing legal consistency and equal protection under Danish law.",
+			"desc": "Political commentary on Altinget demanding equal bodily protection for boys and girls under Danish law.",
 			"glyphs": [
 				"A",
 				"L",
@@ -2027,8 +1946,9 @@
 		},
 		{
 			"link": "https://danskelove.dk/straffeloven#245",
+			"type": "Law",
 			"name": "Danish Criminal Code Section 245 (Straffeloven)",
-			"desc": "Danish penal code regulating bodily harm and aggravated assault.",
+			"desc": "Danish penal code regulating aggravated bodily harm and assault.",
 			"glyphs": [
 				"S",
 				"T",
@@ -2044,8 +1964,9 @@
 		},
 		{
 			"link": "https://www.althingi.is/altext/erindi/148/148-787.pdf",
+			"type": "Law",
 			"name": "Iceland Parliament Bill 148-787 Document",
-			"desc": "Official legislative filing submitted to the Althingi during Iceland's proposed circumcision ban.",
+			"desc": "Official legislative submission to the Althingi supporting Iceland's proposed child circumcision ban.",
 			"glyphs": [
 				"A",
 				"L",
@@ -2061,8 +1982,9 @@
 		},
 		{
 			"link": "https://www.theguardian.com/society/2026/jan/10/circumcision-classed-as-possible-child-abuse-in-draft-cps-document",
+			"type": "News",
 			"name": "CPS draft guidance: Circumcision as potential child abuse",
-			"desc": "Guardian article on UK Crown Prosecution Service draft guidance classifying non-therapeutic cutting as potential abuse.",
+			"desc": "Guardian article on UK Crown Prosecution Service draft guidance classifying non-therapeutic cutting as potential child abuse.",
 			"glyphs": [
 				"G",
 				"U",
@@ -2080,8 +2002,9 @@
 		},
 		{
 			"link": "https://www.gbnews.com/news/circumcision-harmful-practice-cps",
+			"type": "News",
 			"name": "GB News: CPS classes circumcision as potentially harmful",
-			"desc": "GB News report on Crown Prosecution Service guidance for England and Wales describing circumcision as a potentially harmful practice when performed unsafely, with scrutiny under child cruelty or assault law.",
+			"desc": "GB News report on Crown Prosecution Service guidance for England and Wales scrutinizing unsafe circumcision under child cruelty law.",
 			"glyphs": [
 				"G",
 				"B",
@@ -2099,8 +2022,9 @@
 		},
 		{
 			"link": "https://www.secularism.org.uk/news/2026/01/cps-draft-guidance-classes-circumcision-as-potential-child-abuse",
+			"type": "News",
 			"name": "National Secular Society: CPS draft guidance",
-			"desc": "NSS report supporting UK Crown Prosecution Service draft guidance on male circumcision.",
+			"desc": "NSS report backing UK Crown Prosecution Service draft guidance on male circumcision.",
 			"glyphs": [
 				"N",
 				"S",
@@ -2116,8 +2040,9 @@
 		},
 		{
 			"link": "https://www.secularism.org.uk/news/2026/01/nss-calls-for-government-action-after-latest-circumcision-death",
+			"type": "News",
 			"name": "National Secular Society: Call for government action",
-			"desc": "NSS response following a infant circumcision fatality in the UK calling for legislative action.",
+			"desc": "NSS call for statutory UK government action following an infant circumcision fatality.",
 			"glyphs": [
 				"N",
 				"S",
@@ -2133,8 +2058,9 @@
 		},
 		{
 			"link": "https://www.publichealth.hscni.net/sites/default/files/2024-09/Regional%20Guidance%20re%20Non%20Therapeutic%20Male%20Circumcision%20Aug%202024%20Final.pdf",
+			"type": "Policy",
 			"name": "Northern Ireland Regional Guidance on Male Circumcision",
-			"desc": "HSC Public Health Agency guidance on non-therapeutic male circumcision practices.",
+			"desc": "HSC Public Health Agency regulatory guidance on non-therapeutic male circumcision.",
 			"glyphs": [
 				"H",
 				"S",
@@ -2150,8 +2076,9 @@
 		},
 		{
 			"link": "https://www.cqc.org.uk/sites/default/files/20190325%20Additional%20guidance%20and%20prompts_non-therapeutic%20male%20circumcision.pdf",
+			"type": "Policy",
 			"name": "CQC Guidance on non-therapeutic male circumcision",
-			"desc": "Care Quality Commission guidance prompts for clinics performing male circumcision in England.",
+			"desc": "Care Quality Commission regulatory inspection guidance for England.",
 			"glyphs": [
 				"C",
 				"Q",
@@ -2167,8 +2094,9 @@
 		},
 		{
 			"link": "https://blogs.timesofisrael.com/u-s-circumcision-lawsuit-advances-as-doctors-behind-policy-backtrack/",
+			"type": "News",
 			"name": "US Circumcision Lawsuit Advances as Doctors Backtrack",
-			"desc": "Times of Israel blog reporting on US lawsuits challenging AAP policy statements.",
+			"desc": "Report on US legal challenges exposing expired AAP circumcision policy statements.",
 			"glyphs": [
 				"T",
 				"O",
@@ -2183,9 +2111,10 @@
 			"class": []
 		},
 		{
-			"link": "https://jewishjournal.com/news/united-states/130605/#.U70GU6SV9w8.twitter",
+			"link": "https://jewishjournal.com/news/united-states/130605/",
+			"type": "News",
 			"name": "US intervenes in Europe's circumcision wars",
-			"desc": "Jewish Journal article documenting diplomatic intervention by US officials in European debates.",
+			"desc": "Jewish Journal article documenting diplomatic pressure by US officials against European child-protection initiatives.",
 			"glyphs": [
 				"J",
 				"J",
@@ -2201,8 +2130,9 @@
 		},
 		{
 			"link": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2025/09/johns-hopkins-study-newborn-male-circumcision-rates-in-us-dropped-between-2012-and-2022",
+			"type": "Report",
 			"name": "Johns Hopkins Study: US Circumcision Rates Dropped (2012-2022)",
-			"desc": "Johns Hopkins Medicine release detailing significant decline in US newborn circumcision rates.",
+			"desc": "Johns Hopkins Medicine release detailing a nationwide decline in US newborn circumcision rates.",
 			"glyphs": [
 				"J",
 				"H",
@@ -2217,9 +2147,10 @@
 			"class": []
 		},
 		{
-			"link": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2838312?guestAccessKey=70b44e9e-2664-44ac-8af7-56a0d1fcfd0b",
-			"name": "Trends in Circumcision Among Newborn Males in US (JAMA)",
-			"desc": "JAMA Pediatrics national trends study documenting declining circumcision rates across American hospitals.",
+			"link": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2838312",
+			"type": "Study",
+			"name": "Trends in Circumcision Among Newborn Males in US (JAMA Pediatrics)",
+			"desc": "JAMA Pediatrics national trends study documenting declining newborn circumcision rates across American hospitals.",
 			"glyphs": [
 				"J",
 				"A",
@@ -2235,8 +2166,9 @@
 		},
 		{
 			"link": "https://www.medpagetoday.com/pediatrics/generalpediatrics/117464",
+			"type": "News",
 			"name": "Less Than Half of U.S. Boys Now Circumcised",
-			"desc": "MedPage Today analysis showing nationwide drop in circumcision rates below 50%.",
+			"desc": "MedPage Today analysis showing nationwide hospital circumcision rates falling below 50%.",
 			"glyphs": [
 				"M",
 				"P",
@@ -2252,8 +2184,9 @@
 		},
 		{
 			"link": "https://studyfinds.org/circumcision-rates-decline-despite-medical-support/",
+			"type": "News",
 			"name": "StudyFinds: Circumcision in decline in US",
-			"desc": "Report analyzing why fewer American parents choose infant circumcision despite medical group statements.",
+			"desc": "Report analyzing why American parents increasingly keep their sons intact despite US medical association lobbying.",
 			"glyphs": [
 				"S",
 				"F",
@@ -2269,8 +2202,9 @@
 		},
 		{
 			"link": "https://worldpopulationreview.com/country-rankings/circumcision-by-country",
-			"name": "Circumcision by Country 2025 (World Population Review)",
-			"desc": "Global demographic data mapping circumcision prevalence rates country by country.",
+			"type": "Report",
+			"name": "Circumcision by Country (World Population Review)",
+			"desc": "Global demographic data illustrating that the majority of the world's male population is intact.",
 			"glyphs": [
 				"W",
 				"P",
@@ -2285,9 +2219,10 @@
 			"class": []
 		},
 		{
-			"link": "https://link.springer.com/article/10.1186/s12963-016-0073-5/tables/1",
+			"link": "https://doi.org/10.1186/s12963-016-0073-5",
+			"type": "DOI",
 			"name": "Global prevalence estimation of male circumcision",
-			"desc": "Population Health Metrics data table detailing country-specific global prevalence estimates.",
+			"desc": "Population Health Metrics country-by-country demographic estimation of male circumcision prevalence.",
 			"glyphs": [
 				"P",
 				"H",
@@ -2303,8 +2238,9 @@
 		},
 		{
 			"link": "https://www.arclaw.org/countries-that-regulate-circumcision",
+			"type": "Law",
 			"name": "Countries that Regulate Circumcision (ARC Law)",
-			"desc": "ARC Law legislative repository cataloging international regulations and legal restrictions.",
+			"desc": "ARC Law legislative repository cataloging international legal restrictions and judicial rulings.",
 			"glyphs": [
 				"A",
 				"R",
@@ -2320,8 +2256,9 @@
 		},
 		{
 			"link": "https://en.wikipedia.org/wiki/Circumcision_and_law",
+			"type": "Article",
 			"name": "Circumcision and law (Wikipedia)",
-			"desc": "Wikipedia summary covering constitutional, criminal, and human rights law perspectives globally.",
+			"desc": "Overview of constitutional, criminal, and human rights law surrounding non-therapeutic circumcision worldwide.",
 			"glyphs": [
 				"W",
 				"K",
@@ -2337,8 +2274,9 @@
 		},
 		{
 			"link": "https://www.oagal.com/en/civil-rights/omskjaring-gutter-demokratisk-grensesporsmal/",
+			"type": "Article",
 			"name": "Male circumcision as a democratic boundary issue",
-			"desc": "Oagal civil rights paper analyzing child rights versus freedom of religion in democratic law.",
+			"desc": "Civil rights analysis of child bodily autonomy versus parental religious freedom in democratic law.",
 			"glyphs": [
 				"O",
 				"A",
@@ -2354,8 +2292,9 @@
 		},
 		{
 			"link": "https://tidsskriftet.no/2015/11/kommentar-og-debatt/omskjaering-av-gutter",
-			"name": "Omskj\u00e6ring av gutter (Tidsskriftet Norway)",
-			"desc": "Norwegian Medical Journal discussion on child bodily integrity and legal regulation.",
+			"type": "Article",
+			"name": "Omskjæring av gutter (Tidsskriftet Norway)",
+			"desc": "Norwegian Medical Journal commentary defending child bodily integrity and age limits.",
 			"glyphs": [
 				"T",
 				"N",
@@ -2371,8 +2310,9 @@
 		},
 		{
 			"link": "https://verksamt.se/en/industry/find-permits/permit/omskarelse-av-pojkar-UKR1982",
+			"type": "Law",
 			"name": "Non-therapeutic male circumcision permits (Verksamt Sweden)",
-			"desc": "Swedish government portal detailing statutory healthcare permits required for procedures.",
+			"desc": "Swedish statutory regulation requiring anesthesia and special medical authorization.",
 			"glyphs": [
 				"V",
 				"S",
@@ -2386,9 +2326,10 @@
 			"class": []
 		},
 		{
-			"link": "https://link.springer.com/book/10.1007/978-1-4020-9167-4",
-			"name": "Circumcision and Human Rights (Springer Book)",
-			"desc": "Monograph examining male circumcision under international human rights treaties and child law.",
+			"link": "https://doi.org/10.1007/978-1-4020-9167-4",
+			"type": "Book",
+			"name": "Circumcision and Human Rights (Denniston, Hodges & Milos, Eds.)",
+			"desc": "Springer volume examining non-therapeutic male circumcision under international human rights treaties and child law.",
 			"glyphs": [
 				"S",
 				"C",
@@ -2404,8 +2345,9 @@
 		},
 		{
 			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1336756/",
-			"name": "Ultra-Orthodox Jews criticised over circumcision practice",
-			"desc": "PMC report on public health and legal controversies surrounding metzitzah b'peh.",
+			"type": "PMC",
+			"name": "Public health controversy over metzitzah b'peh (BMJ / PMC)",
+			"desc": "Report on fatal neonatal herpes infections and regulatory disputes over direct oral suction during ritual circumcision.",
 			"glyphs": [
 				"P",
 				"M",
@@ -2421,8 +2363,9 @@
 		},
 		{
 			"link": "https://omni.se/akesson-lat-judar-omskara-men-inte-muslimer/a/16M9EM",
-			"name": "\u00c5kesson: Allow Jewish circumcision but not Muslim",
-			"desc": "Omni report on political debates in Sweden regarding religious circumcision exemptions.",
+			"type": "News",
+			"name": "Political double standards in Swedish circumcision debate (Omni)",
+			"desc": "Omni report highlighting selective political proposals regarding religious circumcision exemptions in Sweden.",
 			"glyphs": [
 				"O",
 				"M",
@@ -2439,9 +2382,10 @@
 	],
 	"additional research and meta": [
 		{
-			"link": "https://publications.aap.org/pediatrics/article-abstract/131/4/796/31907/Cultural-Bias-in-the-AAP-s-2012-Technical-Report",
-			"name": "AAP cultural bias critique",
-			"desc": "Criticism of American Academy of Pediatrics stance",
+			"link": "https://doi.org/10.1542/peds.2012-2896",
+			"type": "DOI",
+			"name": "Cultural Bias in the AAP's 2012 Technical Report on Male Circumcision (Frisch et al., 2013)",
+			"desc": "Landmark Pediatrics critique signed by 38 senior European and Canadian pediatricians exposing cultural bias in the AAP report.",
 			"glyphs": [
 				"A",
 				"A",
@@ -2449,14 +2393,17 @@
 			],
 			"tags": [
 				"aap",
-				"bias"
+				"bias",
+				"europe",
+				"pediatrics"
 			],
 			"class": []
 		},
 		{
-			"link": "https://www.researchgate.net/publication/271841897_A_CDC-requested_Evidence-based_Critique_of_the_Centers_for_Disease_Control_and_Prevention_2014_Draft_on_Male_Circumcision",
-			"name": "Evidence-based critique of CDC",
-			"desc": "Analysis of CDC circumcision recommendations",
+			"link": "https://doi.org/10.1080/15265161.2014.990773",
+			"type": "DOI",
+			"name": "Do the Benefits of Male Circumcision Outweigh the Risks? A Critique of the Proposed CDC Guidelines (Earp, 2015)",
+			"desc": "Bioethical and methodological critique exposing flaws in the CDC's draft circumcision recommendations.",
 			"glyphs": [
 				"C",
 				"D",
@@ -2464,31 +2411,33 @@
 			],
 			"tags": [
 				"cdc",
-				"critique"
+				"critique",
+				"bioethics"
 			],
 			"class": []
 		},
 		{
-			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4364150/",
-			"name": "Critique of Proposed CDC Guidelines (PMC)",
-			"desc": "PMC full text analyzing ethical and methodological flaws in CDC circumcision recommendations.",
+			"link": "https://www.researchgate.net/publication/271841897_A_CDC-requested_Evidence-based_Critique_of_the_Centers_for_Disease_Control_and_Prevention_2014_Draft_on_Male_Circumcision",
+			"type": "Study",
+			"name": "Comprehensive Evidence-Based Critique of the 2014 CDC Draft (Van Howe)",
+			"desc": "Detailed epidemiological review requested during public comment exposing selective data use by the CDC.",
 			"glyphs": [
-				"P",
-				"M",
-				"C",
+				"V",
+				"H",
 				"C"
 			],
 			"tags": [
 				"cdc",
-				"pmc",
-				"critique"
+				"critique",
+				"epidemiology"
 			],
 			"class": []
 		},
 		{
 			"link": "https://www.researchgate.net/publication/396776580_As_controversies_mount_circumcision_policies_need_a_rethink",
-			"name": "Circumcision policies need rethink",
-			"desc": "Recent academic reassessment",
+			"type": "Policy",
+			"name": "As controversies mount, circumcision policies need a rethink",
+			"desc": "Academic reassessment calling for policy reform on non-therapeutic child circumcision.",
 			"glyphs": [
 				"R",
 				"P"
@@ -2501,8 +2450,9 @@
 		},
 		{
 			"link": "https://www.gesetze-im-internet.de/bgb/__1631d.html",
-			"name": "German Circumcision Law",
-			"desc": "Following a court ruling classifying non-therapeutic circumcision as bodily harm, the German parliament passed a law permitting it under specific conditions.",
+			"type": "Law",
+			"name": "German Circumcision Law (§ 1631d BGB)",
+			"desc": "Statutory exception enacted by the German parliament after the Cologne court ruled non-therapeutic circumcision constitutes bodily harm.",
 			"glyphs": [
 				"G",
 				"C",
@@ -2518,8 +2468,9 @@
 		},
 		{
 			"link": "https://antimisandry1505.wordpress.com/2025/04/02/foreskins-functions-everyone-should-learn-about/",
+			"type": "Article",
 			"name": "Functions of foreskin",
-			"desc": "Here is a study proving that humans\u2019 foreskin is not vestigial like wisdom teeth, in fact, humans\u2019 foreskin is an evolutionary advantage.",
+			"desc": "Overview explaining why the human foreskin is an evolutionary advantage rather than vestigial tissue.",
 			"glyphs": [
 				"F",
 				"O",
@@ -2534,8 +2485,9 @@
 		},
 		{
 			"link": "https://antimisandry1505.wordpress.com/2025/04/03/studies-exposing-the-harm-of-circumcision/",
-			"name": "List of studies and researches expose the harm of circumcison",
-			"desc": "Studies exposing the harm of circumcision.",
+			"type": "Article",
+			"name": "Compilation of studies exposing the harm of circumcision",
+			"desc": "Curated list of research papers documenting anatomical, neurological, and sexual harms of circumcision.",
 			"glyphs": [
 				"C",
 				"E"
@@ -2549,8 +2501,9 @@
 		},
 		{
 			"link": "https://antimisandry1505.wordpress.com/2025/10/13/effects-of-extreme-pain-in-newborns-and-consequences-of-infant-circumcision/",
-			"name": "How extreme pain negatively effect newborns short-term and long-term",
-			"desc": "Circumcision is an archetypal case of intense newborn pain. It involves removing a large portion of the foreskin (typically on the order of 30\u201350% of penile skin) and cutting through highly innervated tissue",
+			"type": "Article",
+			"name": "Short-term and long-term effects of extreme pain in newborns",
+			"desc": "Analysis of intense newborn pain and neurological trauma caused by excising highly innervated preputial tissue.",
 			"glyphs": [
 				"P",
 				"N",
@@ -2565,8 +2518,9 @@
 		},
 		{
 			"link": "https://antimisandry1505.wordpress.com/2025/02/17/why-do-almost-all-mammals-have-foreskin/",
-			"name": "Why all mammals have their penile glans covered when not aroused",
-			"desc": "Why do almost all mammals have foreskin?",
+			"type": "Article",
+			"name": "Why mammals have their penile glans covered when non-erect",
+			"desc": "Evolutionary overview of why virtually all male mammals possess a protective prepuce.",
 			"glyphs": [
 				"M",
 				"F",
@@ -2581,8 +2535,9 @@
 		},
 		{
 			"link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10159837/",
-			"name": "Reply to Morris et al. (PMC10159837)",
-			"desc": "PMC paper dismantling flawed claims in pro-circumcision advocacy literature.",
+			"type": "PMC",
+			"name": "Peer-Reviewed Reply to Morris et al. (PMC10159837)",
+			"desc": "Scholarly rebuttal dismantling methodological distortions in pro-circumcision advocacy literature.",
 			"glyphs": [
 				"P",
 				"M",
@@ -2599,8 +2554,9 @@
 		},
 		{
 			"link": "https://www.arclaw.org/letters/circumcision-a-bioethical-challenge",
+			"type": "Law",
 			"name": "Circumcision: A Bioethical Challenge (ARC Law)",
-			"desc": "ARC Law bioethical analysis reviewing infant autonomy and parental decision limits.",
+			"desc": "ARC Law bioethical analysis reviewing infant autonomy and limits on proxy parental consent.",
 			"glyphs": [
 				"A",
 				"R",
@@ -2616,8 +2572,9 @@
 		},
 		{
 			"link": "https://www.arclaw.org/medical-and-ethical-positions",
-			"name": "Medical & Ethical Positions (ARC Law)",
-			"desc": "Compilation of official statements from international medical associations opposing routine circumcision.",
+			"type": "Policy",
+			"name": "Medical & Ethical Positions Worldwide (ARC Law)",
+			"desc": "Compilation of official statements from international medical associations opposing routine infant circumcision.",
 			"glyphs": [
 				"A",
 				"R",
@@ -2634,8 +2591,9 @@
 		},
 		{
 			"link": "https://medium.com/mosaic-science/the-troubled-history-of-the-foreskin-ace394b7ffcb",
+			"type": "Article",
 			"name": "The troubled history of the foreskin (Mosaic)",
-			"desc": "Medium / Mosaic article examining historical motives and puritanical origins of modern circumcision.",
+			"desc": "Mosaic Science feature examining the Victorian anti-masturbation and puritanical origins of Anglosphere circumcision.",
 			"glyphs": [
 				"M",
 				"S",
@@ -2651,8 +2609,9 @@
 		},
 		{
 			"link": "https://www.uitgeverijparis.nl/nl/reader/205341/1001427265",
-			"name": "Uitgeverij Paris Reader on Circumcision",
-			"desc": "Academic reader covering legal and bioethical dimensions of bodily integrity.",
+			"type": "Book",
+			"name": "Uitgeverij Paris Reader on Circumcision & Law",
+			"desc": "Dutch academic reader covering legal and bioethical dimensions of children's bodily integrity.",
 			"glyphs": [
 				"U",
 				"P",
@@ -2667,8 +2626,9 @@
 		},
 		{
 			"link": "https://blog.uehiro.ox.ac.uk/2012/05/when-bad-science-kills-or-how-to-spread-aids/",
-			"name": "Fatal irony: The 'circumcision solution' to AIDS",
-			"desc": "Oxford Practical Ethics blog analyzing why mass circumcision campaigns can increase HIV spread.",
+			"type": "Article",
+			"name": "When Bad Science Kills: Fatal irony of the 'circumcision solution'",
+			"desc": "Oxford Uehiro Centre for Practical Ethics analysis on why mass circumcision campaigns risk increasing HIV spread.",
 			"glyphs": [
 				"O",
 				"P",
@@ -2684,9 +2644,10 @@
 			"class": []
 		},
 		{
-			"link": "https://www.cambridge.org/core/journals/journal-of-law-medicine-and-ethics/article/abs/informal-norms-of-hiv-prevention-the-emergence-and-erosion-of-the-condom-code/48E6950A6CD3E429ED241B370993C57C",
-			"name": "Informal Norms of HIV Prevention: Condom Code",
-			"desc": "Journal of Law, Medicine & Ethics paper on how circumcision messaging erodes condom usage.",
+			"link": "https://doi.org/10.1017/jme.2022.52",
+			"type": "DOI",
+			"name": "Informal Norms of HIV Prevention: Erosion of the Condom Code",
+			"desc": "Journal of Law, Medicine & Ethics paper on how medical circumcision messaging undermines condom usage.",
 			"glyphs": [
 				"J",
 				"L",
@@ -2702,8 +2663,9 @@
 		},
 		{
 			"link": "https://medium.com/@bdmarotta/journalists-the-aap-has-no-circumcision-policy-statement-36647821cd6a",
+			"type": "Article",
 			"name": "Journalists: The AAP Has No Circumcision Policy Statement",
-			"desc": "Medium article by Brendon Marotta pointing out that the AAP's 2012 policy expired in 2017.",
+			"desc": "Article by filmmaker Brendon Marotta documenting that the AAP's 2012 circumcision policy expired in 2017 without renewal.",
 			"glyphs": [
 				"M",
 				"A",
@@ -2719,26 +2681,28 @@
 			"class": []
 		},
 		{
-			"link": "https://www.tandfonline.com/doi/full/10.1080/13642987.2023.2199202",
-			"name": "Gender bias in medical nomenclature",
-			"desc": "Taylor & Francis paper comparing 'male circumcision' and 'female genital mutilation' terminologies.",
+			"link": "https://doi.org/10.1080/13642987.2023.2199202",
+			"type": "DOI",
+			"name": "Gender bias in medical nomenclature (International Journal of Human Rights)",
+			"desc": "Peer-reviewed human rights analysis comparing 'male circumcision' and 'female genital mutilation' legal/medical framing.",
 			"glyphs": [
-				"T",
-				"F",
-				"G",
-				"B"
+				"I",
+				"J",
+				"H",
+				"R"
 			],
 			"tags": [
 				"nomenclature",
 				"gender bias",
-				"fgm"
+				"human rights"
 			],
 			"class": []
 		},
 		{
 			"link": "https://pgtzsche1.substack.com/p/ritual-circumcision-of-boys-must",
-			"name": "Peter G\u00f8tzsche: Ritual circumcision of boys must be banned",
-			"desc": "Substack article by Prof. Peter G\u00f8tzsche arguing for equal protection under child safety laws.",
+			"type": "Article",
+			"name": "Peter Gøtzsche: Ritual circumcision of boys must be banned",
+			"desc": "Article by Cochrane co-founder Prof. Peter Gøtzsche arguing for equal legal protection of boys against genital cutting.",
 			"glyphs": [
 				"P",
 				"G",
@@ -2754,8 +2718,9 @@
 		},
 		{
 			"link": "https://ugeskriftet.dk/nyhed/kompromislos-forsker-og-debattor",
+			"type": "Article",
 			"name": "Morten Frisch: Portrait in Ugeskriftet",
-			"desc": "Ugeskriftet portrait of Dr. Morten Frisch and his decades of research on circumcision.",
+			"desc": "Danish Medical Journal profile of Prof. Morten Frisch and his epidemiological research on circumcision.",
 			"glyphs": [
 				"U",
 				"M",
@@ -2770,8 +2735,9 @@
 		},
 		{
 			"link": "https://www.deadlymedicines.dk/horing-om-omskaering-af-drenge/",
-			"name": "Hearing on circumcision of boys - G\u00f8tzsche",
-			"desc": "Deadly Medicines & Organised Crime hearing materials on infant male circumcision.",
+			"type": "Policy",
+			"name": "Hearing on circumcision of boys - Peter Gøtzsche",
+			"desc": "Institute for Scientific Freedom hearing testimony opposing non-therapeutic circumcision of minors.",
 			"glyphs": [
 				"D",
 				"M",
@@ -2787,8 +2753,9 @@
 		},
 		{
 			"link": "https://ugeskriftet.dk/debat/goldstein-udtaler-sig-ikke-som-laege-men-som-religiost-menneske-i-sporgsmalet-om-rituel",
-			"name": "Goldstein speaks as religious individual, not doctor",
-			"desc": "Ugeskriftet debate response addressing religious bias in medical commentary.",
+			"type": "Article",
+			"name": "Ugeskriftet Debate: Religious bias vs. medical ethics",
+			"desc": "Ugeskriftet debate response distinguishing religious advocacy from evidence-based medical ethics.",
 			"glyphs": [
 				"U",
 				"G",
@@ -2802,26 +2769,10 @@
 			"class": []
 		},
 		{
-			"link": "https://iris.who.int/server/api/core/bitstreams/c2119732-ba8d-4eda-8ad2-81e8378ffd37/content",
-			"name": "WHO Manual for Male Circumcision",
-			"desc": "WHO manual detailing surgical protocols, anesthesia, and acknowledged complication risks.",
-			"glyphs": [
-				"W",
-				"H",
-				"O",
-				"M"
-			],
-			"tags": [
-				"who",
-				"manual",
-				"surgical"
-			],
-			"class": []
-		},
-		{
 			"link": "https://stevemoxon.co.uk/only-male-genital-modification-is-control-female-is-competitive-ploy/",
-			"name": "Only Male Genital Modification is Control (Steve Moxon)",
-			"desc": "Essay exploring evolutionary psychology and gendered framing of genital modification.",
+			"type": "Article",
+			"name": "Male Genital Modification as Social Control (Steve Moxon)",
+			"desc": "Essay exploring evolutionary psychology and gendered framing of genital cutting.",
 			"glyphs": [
 				"S",
 				"M",
@@ -2836,8 +2787,9 @@
 		},
 		{
 			"link": "https://acroposthion.com/the-foreskin-industry/",
+			"type": "Article",
 			"name": "The Foreskin Industry (Acroposthion)",
-			"desc": "Investigation into commercial applications and procurement of foreskin tissue.",
+			"desc": "Investigation into commercial biotechnology and cosmetic harvesting of neonatal foreskin tissue.",
 			"glyphs": [
 				"A",
 				"F",
@@ -2852,8 +2804,9 @@
 		},
 		{
 			"link": "https://www.cosmeticassociation.org/foreskin-in-beauty-products/",
+			"type": "Report",
 			"name": "Foreskin in Beauty Products (American Cosmetic Association)",
-			"desc": "Industry overview on the use of neonatal foreskin fibroblast cultures in cosmetics.",
+			"desc": "Industry overview documenting how harvested neonatal foreskin fibroblasts are commercialized in anti-aging cosmetics.",
 			"glyphs": [
 				"A",
 				"C",
@@ -2869,8 +2822,9 @@
 		},
 		{
 			"link": "https://www.globalprotection.com/blog/news-1/a-sex-educator-s-guide-to-foreskins-16",
+			"type": "Article",
 			"name": "A Sex Educator's Guide to Foreskins",
-			"desc": "Global Protection Corp guide on intact anatomy, function, and condom usage.",
+			"desc": "Educational guide on intact anatomy, gliding mechanics, and pleasure.",
 			"glyphs": [
 				"G",
 				"P",
@@ -2886,8 +2840,9 @@
 		},
 		{
 			"link": "https://www.quranicpath.com/misconceptions/intact_sex.html",
-			"name": "QuranicPath: How male circumcision harms women",
-			"desc": "Theological and physical analysis of intact sex from an Islamic perspective.",
+			"type": "Article",
+			"name": "QuranicPath: How male circumcision harms sexual design",
+			"desc": "Quran-centric theological and physiological rejection of male circumcision.",
 			"glyphs": [
 				"Q",
 				"P",
@@ -2903,8 +2858,9 @@
 		},
 		{
 			"link": "https://norm.org/the-lost-list/",
+			"type": "Article",
 			"name": "The Lost List (NORM)",
-			"desc": "Comprehensive list of anatomical structures and nerves permanently lost to circumcision.",
+			"desc": "Comprehensive inventory of anatomical structures, nerves, and functions permanently lost to circumcision.",
 			"glyphs": [
 				"N",
 				"O",
@@ -2917,29 +2873,13 @@
 				"loss"
 			],
 			"class": []
-		},
-		{
-			"link": "https://www.bannerhealth.com/healthcareblog/better-me/how-to-care-for-your-baby-after-circumcision",
-			"name": "How to Care for Your Baby After Circumcision (Banner Health)",
-			"desc": "Clinical instructions highlighting wound care, bleeding monitoring, and infection signs.",
-			"glyphs": [
-				"B",
-				"H",
-				"B",
-				"C"
-			],
-			"tags": [
-				"care",
-				"infant",
-				"banner health"
-			],
-			"class": []
 		}
 	],
 	"news articles": [
 		{
 			"link": "https://www.dr.dk/nyheder/indland/dansk-laege-i-anerkendt-tidsskrift-forbyd-omskaering-af-boern",
-			"name": "Dansk Læge i anerkendt tidsskrift: Forbyd omskæring af børn",
+			"type": "News",
+			"name": "Dansk læge i anerkendt tidsskrift: Forbyd omskæring af børn",
 			"desc": "Danish doctor calls for a ban on circumcision of children in a recognized medical journal.",
 			"glyphs": [
 				"D",
@@ -2955,8 +2895,9 @@
 		},
 		{
 			"link": "https://www.dr.dk/nyheder/politik/forbud-mod-omskaering-af-drenge-splitter-partifaeller-i-hele-folketinget",
+			"type": "News",
 			"name": "Forbud mod omskæring af drenge splitter partifæller i hele Folketinget",
-			"desc": "Debate in the Danish parliament over the ban on circumcision of boys causes division among party members.",
+			"desc": "Debate in the Danish parliament over a proposed ban on circumcision of boys divides party members.",
 			"glyphs": [
 				"D",
 				"R"
@@ -2972,8 +2913,9 @@
 		},
 		{
 			"link": "https://www.dr.dk/nyheder/politik/kun-hver-tiende-dansker-er-enig-med-frederiksen-og-ellemann-i-omskaering-af-drenge",
+			"type": "News",
 			"name": "Kun hver tiende dansker er enig med Frederiksen og Ellemann i omskæring af drenge",
-			"desc": "Only one in ten Danes agrees with Frederiksen and Ellemann on the circumcision of boys.",
+			"desc": "Poll showing roughly nine in ten Danes oppose non-therapeutic circumcision of boys despite party leaders' opposition to a ban.",
 			"glyphs": [
 				"D",
 				"R"
@@ -2991,6 +2933,7 @@
 	"intactivist groups": [
 		{
 			"link": "https://intactamerica.org/",
+			"type": "Organization",
 			"name": "Intact America",
 			"desc": "The largest national advocacy group working to end involuntary child genital cutting in the United States.",
 			"glyphs": [
@@ -3006,6 +2949,7 @@
 		},
 		{
 			"link": "https://www.doctorsopposingcircumcision.org/",
+			"type": "Organization",
 			"name": "Doctors Opposing Circumcision",
 			"desc": "An international group of physicians who oppose non-therapeutic circumcision of infants and children.",
 			"glyphs": [
@@ -3022,6 +2966,7 @@
 		},
 		{
 			"link": "https://intactdenmark.dk/",
+			"type": "Organization",
 			"name": "Intact Denmark",
 			"desc": "Danish organization working for the right of children to keep their genitals intact.",
 			"glyphs": [
@@ -3038,6 +2983,7 @@
 		},
 		{
 			"link": "https://www.intaction.org/",
+			"type": "Organization",
 			"name": "Intaction",
 			"desc": "An educational and activist group dedicated to protecting boys and men from circumcision.",
 			"glyphs": [
@@ -3054,6 +3000,7 @@
 		},
 		{
 			"link": "http://www.noharmm.org/",
+			"type": "Organization",
 			"name": "NOHARMM",
 			"desc": "National Organization to Halt the Abuse and Routine Mutilation of Males.",
 			"glyphs": [
@@ -3071,6 +3018,7 @@
 		},
 		{
 			"link": "https://arclaw.org/",
+			"type": "Organization",
 			"name": "Attorneys for the Rights of the Child",
 			"desc": "A legal advocacy organization dedicated to securing the legal rights of children, including the right to bodily integrity.",
 			"glyphs": [
@@ -3087,8 +3035,9 @@
 		},
 		{
 			"link": "https://bloodstainedmen.org/",
+			"type": "Organization",
 			"name": "Bloodstained Men & Their Friends",
-			"desc": "A protest group that demonstrates against non-consensual infant circumcision.",
+			"desc": "A human rights protest group demonstrating against non-consensual infant circumcision.",
 			"glyphs": [
 				"B",
 				"S",
@@ -3103,8 +3052,9 @@
 		},
 		{
 			"link": "https://www.yourwholebaby.org/",
+			"type": "Organization",
 			"name": "Your Whole Baby",
-			"desc": "A non-profit organization providing comprehensive information on the foreskin and circumcision to parents.",
+			"desc": "A non-profit organization providing comprehensive information on the foreskin and intact care to parents.",
 			"glyphs": [
 				"Y",
 				"W",
@@ -3119,6 +3069,7 @@
 		},
 		{
 			"link": "https://www.galdef.org/",
+			"type": "Organization",
 			"name": "GALDEF",
 			"desc": "Genital Autonomy Legal Defense and Education Fund, pursuing litigation to protect children's bodily integrity.",
 			"glyphs": [
@@ -3136,6 +3087,7 @@
 		},
 		{
 			"link": "https://www.intaktiv.de/",
+			"type": "Organization",
 			"name": "intaktiv e.V.",
 			"desc": "A German voice for genital self-determination, advocating against non-therapeutic circumcision of children.",
 			"glyphs": [
@@ -3153,6 +3105,7 @@
 		},
 		{
 			"link": "https://www.mendocomplain.com/",
+			"type": "Organization",
 			"name": "Men Do Complain",
 			"desc": "A UK-based platform for men to share their negative experiences with circumcision.",
 			"glyphs": [
@@ -3169,8 +3122,9 @@
 		},
 		{
 			"link": "https://15square.org.uk/",
+			"type": "Organization",
 			"name": "15Square (NORM-UK)",
-			"desc": "A UK charity supporting men with foreskin issues and promoting non-surgical solutions.",
+			"desc": "A UK charity supporting men damaged by circumcision and promoting conservative, non-surgical foreskin treatments.",
 			"glyphs": [
 				"15",
 				"S",
@@ -3185,8 +3139,9 @@
 		},
 		{
 			"link": "https://en.intactiwiki.org/wiki/Main_Page",
+			"type": "Archive",
 			"name": "IntactiWiki",
-			"desc": "A wiki-based information resource covering all aspects of genital integrity and circumcision.",
+			"desc": "A wiki-based encyclopedia covering genital integrity, foreskin anatomy, and circumcision research.",
 			"glyphs": [
 				"I",
 				"W"
@@ -3200,8 +3155,9 @@
 		},
 		{
 			"link": "https://intactglobal.org/",
+			"type": "Organization",
 			"name": "Intact Global",
-			"desc": "International framework to unite and assist protective organizations worldwide.",
+			"desc": "International framework uniting and supporting genital autonomy organizations worldwide.",
 			"glyphs": [
 				"I",
 				"G"
@@ -3215,8 +3171,9 @@
 		},
 		{
 			"link": "https://www.norm.org/",
+			"type": "Organization",
 			"name": "National Organization of Restoring Men",
-			"desc": "A nonprofit support network for men undergoing foreskin restoration.",
+			"desc": "A nonprofit support network for men undergoing non-surgical foreskin restoration.",
 			"glyphs": [
 				"N",
 				"O",
@@ -3232,8 +3189,9 @@
 		},
 		{
 			"link": "https://www.darboninstitute.org/",
+			"type": "Organization",
 			"name": "The Darbon Institute",
-			"desc": "Educational think tank promoting human rights and genital autonomy.",
+			"desc": "Australian educational think tank promoting human rights and genital autonomy.",
 			"glyphs": [
 				"T",
 				"D",
@@ -3248,8 +3206,9 @@
 		},
 		{
 			"link": "https://foreskinpride.org/",
+			"type": "Organization",
 			"name": "Foreskin Pride",
-			"desc": "Advocacy focusing on body positivity and normalising intact bodies.",
+			"desc": "Advocacy focusing on body positivity and normalizing intact male anatomy.",
 			"glyphs": [
 				"F",
 				"S",
@@ -3263,8 +3222,9 @@
 		},
 		{
 			"link": "https://www.foregen.org/",
+			"type": "Organization",
 			"name": "Foregen",
-			"desc": "Medical research organization dedicated to regenerating the human foreskin.",
+			"desc": "Biomedical research organization dedicated to regenerating the human foreskin through tissue engineering.",
 			"glyphs": [
 				"F",
 				"R",
@@ -3280,8 +3240,9 @@
 		},
 		{
 			"link": "https://www.circumstitions.com/",
+			"type": "Archive",
 			"name": "Circumstitions",
-			"desc": "Extensive online archive of arguments, research, and history opposing circumcision.",
+			"desc": "Extensive online archive of research, history, and cultural analysis opposing genital cutting.",
 			"glyphs": [
 				"C",
 				"S",
@@ -3296,6 +3257,7 @@
 		},
 		{
 			"link": "https://www.circumcisionisafraud.com/",
+			"type": "Archive",
 			"name": "Circumcision is a Fraud",
 			"desc": "Educational website compiling research, history, and anatomical facts opposing circumcision.",
 			"glyphs": [
@@ -3312,8 +3274,9 @@
 		},
 		{
 			"link": "https://nocirc.org/",
+			"type": "Organization",
 			"name": "NOCIRC",
-			"desc": "The National Organization of Circumcision Information Resource Centers, one of the oldest anti-circumcision groups.",
+			"desc": "The National Organization of Circumcision Information Resource Centers, founded in 1985.",
 			"glyphs": [
 				"N",
 				"O",
@@ -3328,8 +3291,9 @@
 		},
 		{
 			"link": "http://www.savingsons.org/",
+			"type": "Organization",
 			"name": "Saving Sons",
-			"desc": "Resources to educate parents about the risks of circumcision and how to properly care for an intact son.",
+			"desc": "Resources educating parents on foreskin development and proper intact child care.",
 			"glyphs": [
 				"S",
 				"S"
@@ -3343,6 +3307,7 @@
 		},
 		{
 			"link": "https://thewholenetwork.org/",
+			"type": "Organization",
 			"name": "The Whole Network",
 			"desc": "Parenting network promoting intact care, natural birth, and children's bodily boundaries.",
 			"glyphs": [
@@ -3359,8 +3324,9 @@
 		},
 		{
 			"link": "https://www.cirp.org/",
-			"name": "CIRP library",
-			"desc": "Extensive archive of circumcision research",
+			"type": "Archive",
+			"name": "CIRP Library",
+			"desc": "Circumcision Information and Resource Pages — archive of medical and legal literature.",
 			"glyphs": [
 				"C",
 				"L"
@@ -3373,8 +3339,9 @@
 		},
 		{
 			"link": "http://www.drmomma.org/",
+			"type": "Archive",
 			"name": "Dr. Momma",
-			"desc": "Research and evidence-based articles regarding intact bodies, breastfeeding, and gentle parenting.",
+			"desc": "Research and evidence-based articles regarding intact bodies and gentle parenting.",
 			"glyphs": [
 				"D",
 				"M"
@@ -3388,8 +3355,9 @@
 		},
 		{
 			"link": "https://change.org/ProtectBoysToo",
+			"type": "Petition",
 			"name": "Protect Boys Too",
-			"desc": "Petition to the UK Government calling for equal protection for boys from medically unnecessary, non-consensual genital cutting.",
+			"desc": "Petition to the UK Government calling for equal legal protection for boys from medically unnecessary genital cutting.",
 			"glyphs": [
 				"P",
 				"B",
