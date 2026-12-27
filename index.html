@@ -1104,7 +1104,7 @@ class ResearchCatalog {
 		const total = this.#entries.length;
 		dom.status.textContent = query
 			? `${visibleCount} of ${total} sources matching “${query}”`
-			: `${total} verified sources`;
+			: `${total} sources`;
 	}
 
 	#syncUrl(query) {
