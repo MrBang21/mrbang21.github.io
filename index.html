@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MrBang21 :: Research about the evil of infant circumcision</title>
+<title>MrBang21 :: Research on the Harms of Infant Circumcision</title>
+<meta name="description" content="Curated database of peer-reviewed medical studies, anatomical research, legal documents, and resources on foreskin anatomy and the harms of non-therapeutic circumcision.">
+<meta property="og:title" content="MrBang21 :: Research on the Harms of Infant Circumcision">
+<meta property="og:description" content="Interactive archive of peer-reviewed DOI studies, sensory anatomy, bioethics, and policy resources regarding genital autonomy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mrbang21.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@MrBang21">
 <style>
 *, *::before, *::after {
 	box-sizing: border-box;
@@ -13,104 +20,237 @@
 
 :root {
 	color-scheme: dark;
-	scrollbar-color: oklch(0.6 0.2 220) oklch(0.2 0 0);
-	--bg: oklch(0.2 0 0);
-	--card-back: oklch(0.25 0 0);
-	--card-back-hover: oklch(0.3 0 0);
-	--card-front: oklch(0.3 0 0);
-	--card-front-hover: oklch(0.35 0 0);
-	--border: oklch(0.3 0 0);
-	--accent: oklch(0.6 0.2 220);
-	--accent-hover: oklch(0.7 0.2 220);
-	--text: oklch(0.9 0 0);
-	--text-muted: oklch(0.7 0 0);
+	scrollbar-color: oklch(0.65 0.19 220) oklch(0.18 0 0);
+	--bg: oklch(0.18 0.005 240);
+	--bg-elevated: oklch(0.22 0.008 240 / 0.88);
+	--card-back: oklch(0.24 0.008 240);
+	--card-front: oklch(0.29 0.01 240);
+	--border: oklch(0.33 0.012 240);
+	--border-highlight: oklch(0.5 0.08 220);
+	--accent: oklch(0.68 0.18 220);
+	--accent-hover: oklch(0.78 0.18 220);
+	--accent-soft: oklch(0.68 0.18 220 / 0.15);
+	--text: oklch(0.93 0 0);
+	--text-muted: oklch(0.72 0.01 240);
 	--radius: 1em;
-	--bounce: cubic-bezier(0.68, -0.55, 0.27, 1.55);
+	--bounce: cubic-bezier(0.34, 1.45, 0.64, 1);
 	--snap: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-html,
-body,
-textarea,
-select,
-div {
+html, body, div, ul, nav {
 	scrollbar-width: thin;
-	scrollbar-gutter: stable;
 }
+
 html {
-	font-size: clamp(1rem, 1.2vw, 1.125rem);
+	font-size: clamp(1rem, 1.1vw, 1.125rem);
+	scroll-behavior: smooth;
+	scrollbar-gutter: stable;
+
+	@media (prefers-reduced-motion: reduce) {
+		scroll-behavior: auto;
+	}
 }
 
 body {
 	background: var(--bg);
 	color: var(--text);
-	font-family: system-ui, sans-serif;
-	min-height: 100vh;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	min-height: 100dvh;
 	display: flex;
 	flex-direction: column;
-	font-size: 1em;
 	overflow-x: clip;
-	overflow-y: scroll;
-	>header,
-	>main,
-	>footer {
+
+	> header,
+	> nav.jump-bar > .inner,
+	> main,
+	> footer {
 		width: 100%;
-		max-width: 90em;
-		margin: 0 auto;
-		padding: 1em .5em;
+		max-width: 84em;
+		margin-inline: auto;
+		padding-inline: clamp(0.75em, 2.5vw, 1.5em);
 	}
-	>header {
-		display: flex;
-		align-items: center;
-		gap: 1em;
+
+	> header {
+		padding-block: 1.75em 1.25em;
 		border-bottom: 1px solid var(--border);
+
 		h1 {
-			font-weight: 600;
-			color: var(--text);
+			font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+			font-weight: 700;
+			letter-spacing: 0.03em;
+			line-height: 1.15;
+			margin-bottom: 0.4em;
+
 			span {
 				color: var(--accent);
 			}
 		}
+
 		p {
 			color: var(--text-muted);
-			font-size: 1em;
+			max-width: 72ch;
+			line-height: 1.55;
+			margin-bottom: 0.65em;
+		}
+
+		.toolbar {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			justify-content: space-between;
+			gap: 0.75em 1.25em;
+			margin-top: 1em;
+
+			.quick-search-btn {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.6em;
+				background: var(--card-back);
+				color: var(--text-muted);
+				border: 1px solid var(--border);
+				border-radius: 999px;
+				padding: 0.5em 1em;
+				font: inherit;
+				font-size: 0.9em;
+				cursor: pointer;
+				transition: border-color 0.2s var(--snap), color 0.2s var(--snap);
+
+				&:hover,
+				&:focus-visible {
+					border-color: var(--accent);
+					color: var(--text);
+					outline: none;
+				}
+
+				kbd {
+					font-family: ui-monospace, monospace;
+					font-size: 0.8em;
+					background: var(--bg);
+					border: 1px solid var(--border);
+					border-radius: 0.35em;
+					padding: 0.1em 0.45em;
+					color: var(--accent);
+				}
+			}
+		}
+
+		.status-line {
+			margin: 0;
+			font-size: 0.9em;
+			color: var(--text-muted);
+			letter-spacing: 0.03em;
 		}
 	}
-	>main {
-		flex: 1;
-		max-width: 80em;
+
+	> nav.jump-bar {
+		position: sticky;
+		top: 0;
+		z-index: 200;
+		background: var(--bg-elevated);
+		backdrop-filter: blur(12px);
+		border-bottom: 1px solid var(--border);
+		padding-block: 0.55em;
+
+		> .inner {
+			display: flex;
+			align-items: center;
+			gap: 0.5em;
+			overflow-x: auto;
+			scrollbar-width: none;
+
+			&::-webkit-scrollbar {
+				display: none;
+			}
+
+			a.pill {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.45em;
+				white-space: nowrap;
+				padding: 0.35em 0.85em;
+				border-radius: 999px;
+				font-size: 0.82em;
+				font-weight: 600;
+				text-transform: capitalize;
+				color: var(--text-muted);
+				background: var(--card-back);
+				border: 1px solid var(--border);
+				transition: all 0.2s var(--snap);
+
+				&:hover,
+				&:focus-visible {
+					color: var(--text);
+					border-color: var(--accent);
+					background: var(--accent-soft);
+					outline: none;
+				}
+
+				&.empty {
+					opacity: 0.35;
+					pointer-events: none;
+				}
+
+				.count {
+					font-size: 0.85em;
+					color: var(--accent);
+					font-variant-numeric: tabular-nums;
+				}
+			}
+		}
 	}
-	>footer {
+
+	> main {
+		flex: 1;
+		padding-block: 1em 3em;
+
+		article {
+			scroll-margin-top: 3.75em;
+			margin-bottom: 2.5em;
+
+			> .section-head {
+				display: flex;
+				align-items: baseline;
+				justify-content: space-between;
+				gap: 1em;
+				margin: 1.25em 0 0.85em;
+				border-bottom: 1px solid var(--border);
+				padding-bottom: 0.35em;
+
+				h2.title {
+					font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+					font-weight: 700;
+					text-transform: capitalize;
+					letter-spacing: 0.06em;
+					color: var(--text);
+				}
+
+				.section-count {
+					font-size: 0.85em;
+					color: var(--text-muted);
+					font-variant-numeric: tabular-nums;
+				}
+			}
+		}
+	}
+
+	> footer {
 		border-top: 1px solid var(--border);
-		text-align: center;
-		font-size: 0.8em;
+		padding-block: 1.5em 6.5em;
+		font-size: 0.85em;
 		color: var(--text-muted);
-		text-align: right;
-		margin: 1em auto 10em;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		gap: 0.5em 1.5em;
 	}
 }
+
 a {
 	color: var(--accent);
 	text-decoration: none;
+
 	&:hover {
 		color: var(--accent-hover);
-	}
-}
-h1, h2, h3 {
-	font-weight: 600;
-	color: var(--text);
-	letter-spacing: 0.125em;
-	margin: .5em 0 0.25em;
-}
-h1 { font-size: 3em; }
-h2 { font-size: 2.5em; }
-h3 { font-size: 2em; }
-
-p {
-	line-height: 1.5;
-	margin-bottom: 1em;
-	&:last-child {
-		margin-bottom: 0;
 	}
 }
 
@@ -121,317 +261,510 @@ ul.tags {
 
 ul.cards {
 	display: grid;
-	position: relative;
-	grid-template-columns: repeat(
-		auto-fill,
-		minmax(
-			min(100%, 22em),
-			1fr
-		)
-	);
-	align-items: stretch;
-	gap: 1em;
-	>li {
-		aspect-ratio: 16 / 9;
-		--width: 100%;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 21em), 1fr));
+	gap: 1.1em;
+
+	> li {
+		aspect-ratio: 16 / 9.5;
 		position: relative;
 		z-index: 1;
-		&:hover,
-		&:focus-within {
-			z-index: 10;
-		}
-		z-index: 1;
+
 		&.wide {
 			grid-column: span 2;
-			aspect-ratio: 32 / 9;
-		}
-		@media (max-width: 48em) {
-			&.wide {
+			aspect-ratio: 32 / 9.5;
+
+			@media (max-width: 52em) {
 				grid-column: span 1;
-				aspect-ratio: 16 / 9;
+				aspect-ratio: 16 / 9.5;
 			}
 		}
-		&.forced {
-			z-index: 10;
-			.card {
-				transform: rotateY(180deg);
-				scale: 1.1;
-			}
+
+		&:hover,
+		&:focus-within,
+		&.flipped,
+		&.select {
+			z-index: 30;
 		}
-		>a {
+
+		> a.card-link {
 			display: block;
 			width: 100%;
 			height: 100%;
 			position: relative;
-			z-index: 1;
-			overflow: visible;
-			perspective: 80svw;
-			&:hover {
-				z-index: 10000;
+			perspective: 75em;
+			outline: none;
+
+			&:focus-visible > .card {
+				outline: 2px solid var(--accent);
+				outline-offset: 3px;
 			}
-			&:hover .card,
-			&:focus-within .card {
+		}
+
+		@media (hover: hover) {
+			> a.card-link:hover > .card,
+			> a.card-link:focus-within > .card {
 				transform: rotateY(180deg);
-				scale: 1.1;
-				box-shadow: 0 .2em 2em -.5em #000;
-				z-index: 5;
+				scale: 1.05;
+				box-shadow: 0 0.75em 2.25em -0.5em oklch(0 0 0 / 0.75);
 			}
-			>.card {
-				z-index: 1;
-				transform-style: preserve-3d;
-				transform: rotateY(0deg);
-				scale: 1;
-				transform-origin: center;
+		}
+
+		&.flipped > a.card-link > .card,
+		&.select > a.card-link > .card {
+			transform: rotateY(180deg);
+			scale: 1.04;
+			box-shadow: 0 0.75em 2.25em -0.5em oklch(0 0 0 / 0.8);
+
+			> .face {
+				border-color: var(--accent);
+			}
+		}
+
+		.card {
+			transform-style: preserve-3d;
+			transform: rotateY(0deg);
+			scale: 1;
+			position: absolute;
+			inset: 0;
+			border-radius: var(--radius);
+			transition:
+				transform 0.52s var(--bounce),
+				scale 0.35s var(--snap),
+				box-shadow 0.35s ease;
+
+			@media (prefers-reduced-motion: reduce) {
+				transition: opacity 0.15s ease;
+			}
+
+			> .back,
+			> .face {
+				backface-visibility: hidden;
+				-webkit-backface-visibility: hidden;
 				position: absolute;
 				inset: 0;
 				display: flex;
 				flex-direction: column;
-				box-shadow: 0 0 0 0 transparent;
-				transition:
-					transform .5s var(--bounce) .1s,
-					scale .7s var(--snap),
-					box-shadow .5s ease;
-				>.back,
-				>.face {
-					backface-visibility: hidden;
+				border-radius: var(--radius);
+				overflow: clip;
+				border: 1.5px solid var(--border);
+				transition: border-color 0.2s var(--snap);
+			}
+
+			> .back {
+				background: var(--card-back);
+				transform: rotateY(0deg);
+				align-items: center;
+				justify-content: center;
+				text-align: center;
+				padding: 1.25em 1.15em;
+
+				> .badge {
 					position: absolute;
-					inset: 0;
+					top: 0.65em;
+					right: 0.75em;
+					z-index: 2;
+				}
+
+				> .name {
+					z-index: 1;
+					font-size: clamp(0.98rem, 1.15vw, 1.18rem);
+					font-weight: 700;
+					line-height: 1.32;
+					letter-spacing: 0.01em;
+					color: var(--accent);
+					text-wrap: balance;
+					display: -webkit-box;
+					-webkit-line-clamp: 4;
+					-webkit-box-orient: vertical;
+					overflow: hidden;
+				}
+
+				> .glyphs {
+					z-index: 0;
+				}
+			}
+
+			> .face {
+				background: var(--card-front);
+				transform: rotateY(180deg);
+				justify-content: space-between;
+				gap: 0.45em;
+				padding: 0.8em 0.9em;
+				border-color: var(--border-highlight);
+
+				> .face-top {
 					display: flex;
-					flex-direction: column;
-					align-items: center;
-					justify-content: center;
-					text-align: center;
-					padding: 1em;
-					border-radius: var(--radius);
-					corner-shape: squircle;
-					overflow: clip;
-					border: 2px solid var(--border);
-					>.name {
+					align-items: flex-start;
+					justify-content: space-between;
+					gap: 0.5em;
+
+					> .name {
+						font-size: 0.92em;
 						font-weight: 700;
+						line-height: 1.25;
 						color: var(--accent);
-						text-wrap: pretty;
-					}
-				}
-				>.back {
-					background: var(--card-back);
-					transform: rotateY(0deg);
-					>.name {
-						z-index: 1;
-					}
-					>.glyphs {
-						z-index: 0;
-					}
-				}
-				>.face {
-					background: var(--card-front);
-					transform: rotateY(180deg);
-					>.name {
-						font-size: 1.25em;
-						flex: 1 1 auto;
-						display: flex;
-						align-items: flex-end;
-						justify-content: center;
-					}
-					>.desc {
-						color: var(--text-muted);
-						line-height: 1.5;
-						flex: 0 0 50%;
-						width: 100%;
 						text-align: left;
-						background: var(--card-back);
-						padding: 0.75em;
-						border-radius: var(--radius);
-						border: 1px solid var(--border);
-						corner-shape: squircle;
-						overflow: clip auto;
-						text-wrap: pretty;
+						display: -webkit-box;
+						-webkit-line-clamp: 2;
+						-webkit-box-orient: vertical;
+						overflow: hidden;
 					}
-					>.tags {
-						flex: 0 0 1.5em;
-						width: 100%;
-						height: 1.5em;
+				}
+
+				> .desc {
+					color: var(--text);
+					font-size: 0.84em;
+					line-height: 1.45;
+					flex: 1 1 auto;
+					width: 100%;
+					text-align: left;
+					background: var(--card-back);
+					padding: 0.6em 0.75em;
+					border-radius: calc(var(--radius) * 0.65);
+					border: 1px solid var(--border);
+					overflow-y: auto;
+					text-wrap: pretty;
+				}
+
+				> .face-bottom {
+					display: flex;
+					align-items: center;
+					justify-content: space-between;
+					gap: 0.5em;
+					min-height: 1.45em;
+
+					.open-hint {
+						font-size: 0.72em;
+						font-weight: 600;
+						color: var(--accent);
+						white-space: nowrap;
+						opacity: 0.85;
 					}
 				}
 			}
 		}
 	}
 }
+
+.badge {
+	font-size: 0.68em;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	padding: 0.18em 0.55em;
+	border-radius: 999px;
+	background: var(--bg);
+	color: var(--text-muted);
+	border: 1px solid var(--border);
+	white-space: nowrap;
+
+	&:empty {
+		display: none;
+	}
+	--_doi: 145;
+	--_study: 168;
+	--_book: 190;
+
+	--_pmc: 212;
+	--_pubmed: 235;
+	--_project: 258;
+
+	--_law: 78;
+	--_policy: 100;
+	--_report: 122;
+
+	--_social: 280;
+	--_archive: 302;
+	--_article: 325;
+	--_news: 348;
+
+	--_petition: 12;
+	--_video: 34;
+	--_organization: 56;
+
+	&.doi { --hue: var(--_doi); }
+	&.study { --hue: var(--_study); }
+	&.book { --hue: var(--_book); }
+	&.pubmed { --hue: var(--_pubmed); }
+	&.pmc { --hue: var(--_pmc); }
+	&.project { --hue: var(--_project); }
+	&.policy { --hue: var(--_policy); }
+	&.law { --hue: var(--_law); }
+	&.report { --hue: var(--_report); }
+	&.news { --hue: var(--_news); }
+	&.article { --hue: var(--_article); }
+	&.archive { --hue: var(--_archive); }
+	&.video { --hue: var(--_video); }
+	&.social { --hue: var(--_social); }
+	&.organization { --hue: var(--_organization); }
+	&.petition { --hue: var(--_petition); }
+
+	color: oklch(0.9 0.12 var(--hue));
+	background: oklch(0.3 0.08 var(--hue));
+	border-color: oklch(0.4 0.18 var(--hue));
+}
+
 .glyphs {
 	position: absolute;
 	inset: 0;
 	overflow: clip;
+	pointer-events: none;
+	user-select: none;
+
 	.glyph {
 		position: absolute;
-		font-size: 20em;
-		font-weight: 700;
+		font-size: 16em;
+		font-weight: 800;
 		color: var(--bg);
 		line-height: 0.75;
-		inset: auto;
+		opacity: 0.85;
 	}
-	&.a1 {
-		.l1 {
-			top: 50%;
-			left: 50%;
-			transform: translate(-50%, -50%);
-		}
+
+	&.a1 .l1 {
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
 	}
+
 	&.a2 {
-		.l1 {
-			top: -10%;
-			left: -10%;
-		}
-		.l2 {
-			bottom: -10%;
-			right: -10%;
-		}
+		.l1 { top: -8%; left: -8%; }
+		.l2 { bottom: -8%; right: -8%; }
 	}
+
 	&.a3 {
-		.l1 {
-			top: 10%;
-			left: 50%;
-			transform: translate(-50%, -50%);
-		}
-		.l2 { bottom: -10%; left: 0; }
-		.l3 { bottom: -10%; right: -10%; }
+		.l1 { top: 12%; left: 50%; transform: translate(-50%, -50%); }
+		.l2 { bottom: -10%; left: -4%; }
+		.l3 { bottom: -10%; right: -8%; }
 	}
+
 	&.a4 {
-		.l1 {
-			top: -10%;
-			left: -10%;
-		}
-		.l2 {
-			top: -10%;
-			right: -10%;
-		}
-		.l3 {
-			bottom: -10%;
-			left: -10%;
-		}
-		.l4 {
-			bottom: -10%;
-			right: -10%;
-		}
+		.l1 { top: -10%; left: -8%; }
+		.l2 { top: -10%; right: -8%; }
+		.l3 { bottom: -10%; left: -8%; }
+		.l4 { bottom: -10%; right: -8%; }
 	}
 }
 
 ul.tags {
 	display: flex;
-	flex-wrap: wrap;
-	flex-direction: column;
-	align-content: flex-start;
-	gap: 0;
-	li {
-		display: inline-block;
-		font-size: .75em;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	align-items: center;
+	gap: 0.35em;
+	overflow-x: auto;
+	scrollbar-width: none;
+	flex: 1 1 auto;
+
+	&::-webkit-scrollbar {
+		display: none;
+	}
+
+	li button.tag-chip {
+		font: inherit;
+		font-size: 0.72em;
 		color: var(--text-muted);
 		background: var(--card-back);
 		border: 1px solid var(--border);
-		border-radius: .5em;
-		corner-shape: squircle;
-		padding: 0.15em 0.65em;
-		width: fit-content;
+		border-radius: 999px;
+		padding: 0.15em 0.6em;
+		white-space: nowrap;
+		cursor: pointer;
+		transition: all 0.15s var(--snap);
+
+		&:hover,
+		&:focus-visible {
+			color: var(--text);
+			border-color: var(--accent);
+			background: var(--accent-soft);
+			outline: none;
+		}
+	}
+}
+
+#empty-state {
+	text-align: center;
+	padding: 4em 1em;
+	color: var(--text-muted);
+	border: 1px dashed var(--border);
+	border-radius: var(--radius);
+	margin-top: 1.5em;
+
+	p {
+		margin-bottom: 1em;
+		font-size: 1.1em;
+	}
+
+	button {
+		background: var(--accent-soft);
+		color: var(--accent);
+		border: 1px solid var(--accent);
+		border-radius: 999px;
+		padding: 0.5em 1.25em;
+		font: inherit;
+		font-weight: 600;
+		cursor: pointer;
+
+		&:hover {
+			background: var(--accent);
+			color: var(--bg);
+		}
 	}
 }
 
 #filter {
 	position: fixed;
-	inset: auto 1em 1em;
-	z-index: 1000;
-	margin: 0;
+	inset: auto clamp(0.75em, 3vw, 1.5em) 1em;
+	z-index: 500;
+	margin-inline: auto;
 	width: auto;
-	max-width: none;
+	max-width: 46em;
 	color: var(--text);
-	z-index: 100;
-	background: var(--bg);
-	border: 2px solid var(--border);
+	background: oklch(0.2 0.01 240 / 0.95);
+	backdrop-filter: blur(14px);
+	border: 2px solid var(--border-highlight);
 	border-radius: var(--radius);
-	corner-shape: squircle;
-	padding: 1em 1.5em;
-	box-shadow: 0 .5em 2em -.5em #000;
+	padding: 0.65em 1em;
+	box-shadow: 0 0.75em 2.5em -0.5em oklch(0 0 0 / 0.85);
 	opacity: 0;
 	pointer-events: none;
-	transition: all .2s var(--snap);
-	transform: translateY(1em);
+	transform: translateY(1.25em);
+	transition: opacity 0.2s var(--snap), transform 0.2s var(--snap);
 	display: flex;
-	justify-content: space-between;
 	align-items: center;
-	&:not([open]) {
-		display: flex;
-	}
+	gap: 0.65em;
+
 	&[open] {
 		opacity: 1;
 		pointer-events: auto;
 		transform: translateY(0);
 	}
+
+	.search-icon {
+		color: var(--accent);
+		font-size: 1.15em;
+		flex-shrink: 0;
+		user-select: none;
+	}
+
+	#search-input {
+		flex: 1 1 auto;
+		min-width: 0;
+		background: transparent;
+		border: none;
+		color: var(--text);
+		font: inherit;
+		font-size: 1.15em;
+		font-weight: 600;
+		outline: none;
+
+		&::placeholder {
+			color: var(--text-muted);
+			font-weight: 400;
+		}
+
+		&::-webkit-search-cancel-button {
+			display: none;
+		}
+	}
+
+	.nav-hint {
+		font-size: 0.75em;
+		color: var(--text-muted);
+		white-space: nowrap;
+		display: none;
+
+		@media (min-width: 42em) {
+			display: inline-block;
+		}
+
+		kbd {
+			font-family: ui-monospace, monospace;
+			background: var(--card-back);
+			border: 1px solid var(--border);
+			border-radius: 0.3em;
+			padding: 0.1em 0.35em;
+		}
+	}
+
 	.close {
 		background: none;
 		border: none;
 		color: var(--text-muted);
-		font-size: 2em;
-		aspect-ratio: 1;
-		width: 1em;
-		cursor: pointer;
+		font-size: 1.65em;
 		line-height: 1;
-		transition: color .2s var(--snap);
+		width: 1.25em;
+		height: 1.25em;
+		display: grid;
+		place-items: center;
+		cursor: pointer;
+		border-radius: 50%;
+		transition: color 0.15s var(--snap), background 0.15s var(--snap);
+
 		&:hover,
-		&:focus {
+		&:focus-visible {
 			color: var(--accent);
+			background: var(--accent-soft);
 			outline: none;
 		}
 	}
-}
-.status-line {
-	margin-top: .75em;
-	font-size: .9em;
-	color: var(--text-muted);
-	letter-spacing: 0.04em;
-}
-#search {
-	font-size: 1.5em;
-	color: var(--accent);
-	font-weight: 600;
-	white-space: nowrap;
-	overflow: hidden;
-	text-overflow: ellipsis;
 }
 
 .hide {
 	display: none !important;
 }
-#data-links li.select .card {
-	border-color: var(--text);
-	transform: rotateY(180deg) scale(1.05);
-	box-shadow: 0 0 2em rgba(255, 255, 255, 0.1);
-	z-index: 10;
-}
 </style>
 </head>
 <body>
 <header>
-<div>
 	<h1><span>MrBang21</span> / research more, learn more.</h1>
-	<p>This is a collection of research and resources related to the evil of infant circumcision. The information presented here is based on scientific studies, medical literature, and expert opinions. It is intended to educate and raise awareness about the harms and risks associated with this practice. Please explore the sections below for more details and references.</p>
-	<p>Type anywhere to search through the data, or click on the cards to learn more. The glyphs on the back of each card represent key themes or categories related to the topic, while the tags on the front provide additional context and information.</p>
-	<p id="status" class="status-line">Loading sources…</p>
-</div>
-	<dialog id="filter" open>
-		<div id="search" class="text">Type anywhere to search...</div>
-		<button id="filter-close" class="close" title="Clear search (Esc)">&times;</button>
-	</dialog>
+	<p>This is a curated collection of peer-reviewed scientific studies, medical ethics statements, legal filings, and educational resources examining foreskin anatomy and the harms of non-therapeutic infant circumcision.</p>
+	<p>Start typing anywhere to filter by keyword, author, country, or source type (e.g., <em>keratinization</em>, <em>Frisch</em>, <em>Denmark</em>, <em>DOI</em>)—or tap any tag chip on a card to explore related research.</p>
+	<div class="toolbar">
+		<p id="status" class="status-line" role="status" aria-live="polite">Loading sources…</p>
+		<button type="button" id="open-search" class="quick-search-btn" aria-label="Search sources">
+			<span>Search &amp; Filter</span>
+			<kbd>/</kbd>
+		</button>
+	</div>
 </header>
+
+<nav class="jump-bar" aria-label="Resource categories">
+	<div id="category-nav" class="inner"></div>
+</nav>
+
+<dialog id="filter" aria-label="Search sources">
+	<span class="search-icon" aria-hidden="true">&#8981;</span>
+	<input
+		id="search-input"
+		type="search"
+		autocomplete="off"
+		spellcheck="false"
+		placeholder="Search studies, authors, tags (e.g. doi sensitivity)…"
+		aria-label="Filter research cards"
+	>
+	<span class="nav-hint"><kbd>&uarr;</kbd><kbd>&darr;</kbd> select &middot; <kbd>Enter</kbd> open &middot; <kbd>Esc</kbd> clear</span>
+	<button type="button" id="filter-close" class="close" title="Clear search (Esc)" aria-label="Clear search">&times;</button>
+</dialog>
 
 <template id="card-template">
 	<li>
-		<a href="" target="_blank" rel="noopener">
+		<a class="card-link" href="" target="_blank" rel="noopener">
 			<div class="card">
-				<div class="back">
+				<div class="back" aria-hidden="true">
+					<span class="badge"></span>
 					<h3 class="name"></h3>
 					<div class="glyphs"></div>
 				</div>
 				<div class="face">
-					<h3 class="name"></h3>
+					<div class="face-top">
+						<h3 class="name"></h3>
+						<span class="badge"></span>
+					</div>
 					<div class="desc"></div>
-					<ul class="tags"></ul>
+					<div class="face-bottom">
+						<ul class="tags"></ul>
+						<span class="open-hint">Open &nearr;</span>
+					</div>
 				</div>
 			</div>
 		</a>
@@ -439,285 +772,444 @@ ul.tags {
 </template>
 
 <template id="tag-template">
-	<li></li>
+	<li><button type="button" class="tag-chip"></button></li>
 </template>
 
 <template id="glyph-template">
 	<span class="glyph"></span>
 </template>
 
-<template id="data-template">
+<template id="section-template">
 	<article id="">
-		<h2 class="title"></h2>
+		<div class="section-head">
+			<h2 class="title"></h2>
+			<span class="section-count"></span>
+		</div>
 		<ul class="cards"></ul>
 	</article>
 </template>
 
 <main>
-
 	<section id="data-links"></section>
+	<div id="empty-state" class="hide">
+		<p>No sources matched your current filter.</p>
+		<button type="button" id="reset-empty">Show all sources</button>
+	</div>
 </main>
 
 <footer>
-	<div>By <a href="https://x.com/MrBang21" target="_blank" rel="noopener">@MrBang21</a></div>
-	<div>Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> - share freely with attribution.</div>
+	<div>Curated by <a href="https://x.com/MrBang21" target="_blank" rel="noopener">@MrBang21</a></div>
+	<div>Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> &mdash; share freely with attribution.</div>
 </footer>
-<script>
-"use strict";
 
-const
-	cardTemplate = document.getElementById('card-template'),
-	tagTemplate = document.getElementById('tag-template'),
-	glyphTemplate = document.getElementById('glyph-template'),
-	dataTemplate = document.getElementById('data-template'),
-	dataLinks = document.getElementById('data-links');
-
-const addCardsToElement = (element, items) => {
-	items.forEach(item => {
-		const _card = cardTemplate.content.cloneNode(true);
-		_card.querySelector('li').classList.add(...(item.class || []));
-		const href = item.link || '#';
-		const a = _card.querySelector('a');
-		a.href = href;
-		if (href.startsWith('/') && !href.startsWith('//')) {
-			a.removeAttribute('target');
-			a.removeAttribute('rel');
-		}
-		_card.querySelectorAll('.name').forEach(el => {
-			el.textContent = item.name;
-		});
-		_card.querySelector('.desc').textContent = item.desc || '';
-
-		const _glyphs = _card.querySelector('.glyphs');
-		if (_glyphs && Array.isArray(item.glyphs) && item.glyphs.length) {
-			_glyphs.classList.add(`a${item.glyphs.length}`);
-			item.glyphs.forEach((glyph, idx) => {
-				const
-					_glyph = glyphTemplate.content.cloneNode(true),
-					_span = _glyph.querySelector('span');
-				_span.textContent = glyph;
-				_span.classList.add(`l${idx + 1}`);
-				_glyphs.append(_glyph);
-			});
-		}
-
-		const _tags = _card.querySelector('.tags');
-		if (_tags && Array.isArray(item.tags) && item.tags.length) {
-			item.tags.forEach(tag => {
-				const
-					_tag = tagTemplate.content.cloneNode(true),
-					_li = _tag.querySelector('li');
-				_li.textContent = tag;
-				_li.classList.add(`${tag.toLowerCase().replace(/\s+/g, '-')}`);
-				_tags.append(_tag);
-			});
-		}
-
-		element.append(_card);
-	});
+<script type="module">
+const templates = {
+	card: document.getElementById('card-template'),
+	tag: document.getElementById('tag-template'),
+	glyph: document.getElementById('glyph-template'),
+	section: document.getElementById('section-template'),
 };
 
-document.addEventListener('DOMContentLoaded', () => {
-	fetch('data.json')
-		.then(response => response.json())
-		.then(data => {
+const dom = {
+	dataLinks: document.getElementById('data-links'),
+	categoryNav: document.getElementById('category-nav'),
+	status: document.getElementById('status'),
+	dialog: document.getElementById('filter'),
+	input: document.getElementById('search-input'),
+	closeBtn: document.getElementById('filter-close'),
+	openSearchBtn: document.getElementById('open-search'),
+	emptyState: document.getElementById('empty-state'),
+	resetEmptyBtn: document.getElementById('reset-empty'),
+};
 
-			if (!dataLinks || !dataTemplate || !data || typeof data !== 'object') {
+const isTouchPrimary = () => window.matchMedia('(hover: none)').matches;
+
+class ResearchCatalog {
+	#entries = [];
+	#sections = [];
+	#selectedIdx = -1;
+
+	async init() {
+		this.#bindEvents();
+
+		try {
+			const response = await fetch('data.json');
+			if (!response.ok) throw new Error(`HTTP ${response.status}`);
+			const data = await response.json();
+
+			this.#render(data);
+
+			const initialQuery = new URLSearchParams(window.location.search).get('q')?.trim() ?? '';
+			if (initialQuery) {
+				this.setQuery(initialQuery, { focusInput: false });
+			} else {
+				this.#updateStatus(this.#entries.length);
+			}
+		} catch (err) {
+			console.error('Error loading data.json:', err);
+			dom.status.textContent = 'Could not load data.json — verify file path and JSON syntax.';
+		}
+	}
+
+	#render(data) {
+		if (!data || typeof data !== 'object') return;
+
+		const navFrag = document.createDocumentFragment();
+		const sectionsFrag = document.createDocumentFragment();
+
+		for (const [category, items] of Object.entries(data)) {
+			if (!Array.isArray(items) || items.length === 0) continue;
+
+			const slug = category.trim().toLowerCase().replace(/\s+/g, '-');
+			const secClone = templates.section.content.cloneNode(true);
+			const articleEl = secClone.querySelector('article');
+			const titleEl = secClone.querySelector('.title');
+			const countEl = secClone.querySelector('.section-count');
+			const cardsListEl = secClone.querySelector('.cards');
+
+			articleEl.id = slug;
+			titleEl.textContent = category;
+			countEl.textContent = `${items.length}`;
+
+			const pill = document.createElement('a');
+			pill.href = `#${slug}`;
+			pill.className = 'pill';
+			const pillLabel = document.createElement('span');
+			pillLabel.textContent = category;
+			const pillCount = document.createElement('span');
+			pillCount.className = 'count';
+			pillCount.textContent = `${items.length}`;
+			pill.append(pillLabel, pillCount);
+			navFrag.append(pill);
+
+			const sectionRecord = {
+				slug,
+				category,
+				articleEl,
+				countEl,
+				pillEl: pill,
+				pillCountEl: pillCount,
+				cards: [],
+			};
+
+			for (const item of items) {
+				const cardRecord = this.#createCard(item, category);
+				cardsListEl.append(cardRecord.li);
+				this.#entries.push(cardRecord);
+				sectionRecord.cards.push(cardRecord);
+			}
+
+			this.#sections.push(sectionRecord);
+			sectionsFrag.append(secClone);
+		}
+
+		dom.categoryNav.append(navFrag);
+		dom.dataLinks.append(sectionsFrag);
+	}
+
+	#createCard(item, category) {
+		const frag = templates.card.content.cloneNode(true);
+		const li = frag.querySelector('li');
+		const link = frag.querySelector('a.card-link');
+		const href = item.link || '#';
+		const isInternal = href.startsWith('/') && !href.startsWith('//');
+		const typeLabel = typeof item.type === 'string' ? item.type.trim() : '';
+		const typeClass = typeLabel.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+		if (Array.isArray(item.class) && item.class.length) {
+			li.classList.add(...item.class);
+		}
+
+		link.href = href;
+		if (isInternal) {
+			link.removeAttribute('target');
+			link.removeAttribute('rel');
+			frag.querySelector('.open-hint').textContent = 'Open →';
+		}
+
+		frag.querySelectorAll('.name').forEach(el => {
+			el.textContent = item.name ?? '';
+		});
+
+		frag.querySelectorAll('.badge').forEach(el => {
+			el.textContent = typeLabel;
+			if (typeClass) el.classList.add(typeClass);
+		});
+
+		frag.querySelector('.desc').textContent = item.desc ?? '';
+
+		const glyphsEl = frag.querySelector('.glyphs');
+		const glyphs = Array.isArray(item.glyphs) ? item.glyphs.slice(0, 4) : [];
+		if (glyphs.length) {
+			glyphsEl.classList.add(`a${glyphs.length}`);
+			glyphs.forEach((g, idx) => {
+				const gFrag = templates.glyph.content.cloneNode(true);
+				const span = gFrag.querySelector('span');
+				span.textContent = g;
+				span.classList.add(`l${idx + 1}`);
+				glyphsEl.append(gFrag);
+			});
+		}
+
+		const tagsEl = frag.querySelector('.tags');
+		const tags = Array.isArray(item.tags) ? item.tags : [];
+		for (const tag of tags) {
+			const tFrag = templates.tag.content.cloneNode(true);
+			const btn = tFrag.querySelector('button.tag-chip');
+			btn.textContent = tag;
+			btn.dataset.tag = tag;
+			tagsEl.append(tFrag);
+		}
+
+		const haystack = [
+			category,
+			typeLabel,
+			item.name ?? '',
+			item.desc ?? '',
+			href,
+			...tags,
+			...glyphs,
+		].join(' ').toLowerCase();
+
+		return { li, link, haystack };
+	}
+
+	setQuery(query, { focusInput = true } = {}) {
+		dom.input.value = query;
+		if (query.length > 0) {
+			this.#openDialog(focusInput);
+		}
+		this.apply();
+	}
+
+	apply() {
+		const raw = dom.input.value;
+		const trimmed = raw.trim();
+
+		this.#syncUrl(trimmed);
+
+		if (!trimmed) {
+			this.reset({ closeDialog: !dom.dialog.contains(document.activeElement) });
+			return;
+		}
+
+		this.#openDialog(false);
+
+		const tokens = trimmed.toLowerCase().split(/\s+/).filter(Boolean);
+		let totalVisible = 0;
+
+		for (const section of this.#sections) {
+			let sectionVisible = 0;
+
+			for (const entry of section.cards) {
+				const matched = tokens.every(token => entry.haystack.includes(token));
+				entry.li.classList.toggle('hide', !matched);
+				if (!matched) {
+					entry.li.classList.remove('select', 'flipped');
+				} else {
+					sectionVisible++;
+					totalVisible++;
+				}
+			}
+
+			const isEmpty = sectionVisible === 0;
+			section.articleEl.classList.toggle('hide', isEmpty);
+			section.pillEl.classList.toggle('empty', isEmpty);
+			section.countEl.textContent = `${sectionVisible}`;
+			section.pillCountEl.textContent = `${sectionVisible}`;
+		}
+
+		dom.emptyState.classList.toggle('hide', totalVisible > 0);
+		this.#updateStatus(totalVisible, trimmed);
+		this.#selectCard(totalVisible > 0 ? 0 : -1, { scroll: false });
+	}
+
+	reset({ closeDialog = true } = {}) {
+		dom.input.value = '';
+		this.#syncUrl('');
+		this.#clearSelection();
+
+		for (const section of this.#sections) {
+			for (const entry of section.cards) {
+				entry.li.classList.remove('hide', 'select', 'flipped');
+			}
+			const count = section.cards.length;
+			section.articleEl.classList.remove('hide');
+			section.pillEl.classList.remove('empty');
+			section.countEl.textContent = `${count}`;
+			section.pillCountEl.textContent = `${count}`;
+		}
+
+		dom.emptyState.classList.add('hide');
+		this.#updateStatus(this.#entries.length);
+
+		if (closeDialog && dom.dialog.open) {
+			dom.dialog.close();
+		}
+	}
+
+	#visibleEntries() {
+		return this.#entries.filter(e => !e.li.classList.contains('hide'));
+	}
+
+	#clearSelection() {
+		this.#selectedIdx = -1;
+		for (const entry of this.#entries) {
+			entry.li.classList.remove('select');
+		}
+	}
+
+	#selectCard(index, { scroll = true } = {}) {
+		const visible = this.#visibleEntries();
+		for (const entry of this.#entries) {
+			entry.li.classList.remove('select');
+		}
+
+		if (visible.length === 0 || index < 0) {
+			this.#selectedIdx = -1;
+			return;
+		}
+
+		this.#selectedIdx = Math.max(0, Math.min(index, visible.length - 1));
+		const target = visible[this.#selectedIdx];
+		target.li.classList.add('select');
+
+		if (scroll) {
+			target.li.scrollIntoView({ block: 'center', behavior: 'smooth' });
+		}
+	}
+
+	#openSelected() {
+		const visible = this.#visibleEntries();
+		const active = visible[this.#selectedIdx];
+		if (!active) return;
+
+		const href = active.link.href;
+		if (active.link.target === '_blank') {
+			window.open(href, '_blank', 'noopener');
+		} else {
+			window.location.href = href;
+		}
+	}
+
+	#openDialog(focusInput = true) {
+		if (!dom.dialog.open) {
+			dom.dialog.show();
+		}
+		if (focusInput && document.activeElement !== dom.input) {
+			dom.input.focus({ preventScroll: true });
+		}
+	}
+
+	#updateStatus(visibleCount, query = '') {
+		const total = this.#entries.length;
+		dom.status.textContent = query
+			? `${visibleCount} of ${total} sources matching “${query}”`
+			: `${total} verified sources`;
+	}
+
+	#syncUrl(query) {
+		const url = new URL(window.location.href);
+		if (query) {
+			url.searchParams.set('q', query);
+		} else {
+			url.searchParams.delete('q');
+		}
+		window.history.replaceState(null, '', url);
+	}
+
+	#bindEvents() {
+		dom.input.addEventListener('input', () => this.apply());
+
+		dom.closeBtn.addEventListener('click', () => this.reset({ closeDialog: true }));
+		dom.resetEmptyBtn.addEventListener('click', () => this.reset({ closeDialog: true }));
+		dom.openSearchBtn.addEventListener('click', () => this.#openDialog(true));
+
+		dom.dataLinks.addEventListener('click', e => {
+			const tagBtn = e.target.closest('button.tag-chip');
+			if (tagBtn) {
+				e.preventDefault();
+				e.stopPropagation();
+				this.setQuery(tagBtn.dataset.tag ?? '', { focusInput: false });
 				return;
 			}
 
-			Object.entries(data).forEach(([key, items]) => {
-				if (!Array.isArray(items)) {
+			if (!isTouchPrimary()) return;
+
+			const li = e.target.closest('ul.cards > li');
+			if (!li) return;
+
+			if (!li.classList.contains('flipped')) {
+				e.preventDefault();
+				document.querySelectorAll('ul.cards > li.flipped').forEach(el => {
+					if (el !== li) el.classList.remove('flipped');
+				});
+				li.classList.add('flipped');
+			}
+		});
+
+		document.addEventListener('click', e => {
+			if (!e.target.closest('ul.cards > li')) {
+				document.querySelectorAll('ul.cards > li.flipped').forEach(el => el.classList.remove('flipped'));
+			}
+		});
+
+		document.addEventListener('keydown', e => {
+			const isSearching = dom.dialog.open && dom.input.value.trim().length > 0;
+			const inSearchInput = document.activeElement === dom.input;
+
+			if (e.key === 'Escape') {
+				if (dom.dialog.open || dom.input.value) {
+					e.preventDefault();
+					this.reset({ closeDialog: true });
+					dom.input.blur();
+				}
+				return;
+			}
+
+			if (e.key === '/' && !inSearchInput && !e.ctrlKey && !e.metaKey && !e.altKey) {
+				e.preventDefault();
+				this.#openDialog(true);
+				return;
+			}
+
+			if (isSearching) {
+				if (e.key === 'ArrowDown' || (!inSearchInput && e.key === 'ArrowRight')) {
+					e.preventDefault();
+					this.#selectCard(this.#selectedIdx + 1);
 					return;
 				}
-
-				const
-					_section = dataTemplate.content.cloneNode(true),
-					_article = _section.querySelector('article'),
-					_title = _section.querySelector('.title'),
-					_cards = _section.querySelector('.cards');
-
-				if (_article) {
-					_article.id = key.replace(/\s+/g, '-').toLowerCase();
+				if (e.key === 'ArrowUp' || (!inSearchInput && e.key === 'ArrowLeft')) {
+					e.preventDefault();
+					this.#selectCard(this.#selectedIdx - 1);
+					return;
 				}
-				if (_title) {
-					_title.textContent = key;
+				if (e.key === 'Enter') {
+					e.preventDefault();
+					this.#openSelected();
+					return;
 				}
-				if (_cards) {
-					addCardsToElement(_cards, items);
-				}
+			}
 
-				dataLinks.append(_section);
-			});
+			if (inSearchInput || e.target.matches('input, textarea, select, [contenteditable]')) {
+				return;
+			}
 
-			Filter.updateCards();
-			const status = document.getElementById('status');
-			if (status) status.textContent = Filter.cards.length + ' sources';
-		})
-		.catch(error => console.error('Error loading data:', error));
-});
+			if (e.ctrlKey || e.metaKey || e.altKey) return;
 
-const Filter = {
-	search: '',
+			if (e.key === 'Backspace' && dom.input.value.length > 0) {
+				this.#openDialog(true);
+				return;
+			}
 
-	init() {
-		this.element = document.getElementById('filter');
-		this.text = document.getElementById('search');
-		this.cards = [];
-		this.cardIdx = 0;
-
-		const closeBtn = document.getElementById('filter-close');
-		if (closeBtn) closeBtn.addEventListener('click', () => this.reset());
-	},
-	updateCards() {
-		this.cards = Array.from(document.querySelectorAll('#data-links .cards > li'));
-	},
-	async add(letter) {
-		this.search += letter;
-		this.text.textContent = this.search;
-		await this.apply();
-	},
-	async backspace() {
-		if (this.search.length > 0) {
-			this.search = this.search.substring(0, this.search.length - 1);
-			this.text.textContent = this.search.length ? this.search : 'Type anywhere to search...';
-			await this.apply();
-		}
-		if (this.search.length === 0) {
-			this.reset();
-		}
-	},
-	async apply() {
-		if (!this.search) return this.reset();
-
-		const escaped = this.search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-		let freg = new RegExp('^'+escaped, 'i'),
-			areg = new RegExp(escaped, 'i'),
-			visibleCount = 0;
-
-		this.cards.forEach(card => {
-			let glyphs = Array.from(card.querySelectorAll('.glyph')).map(g => g.textContent).join(''),
-				name = card.querySelector('.name').textContent,
-				desc = card.querySelector('.desc').textContent,
-				tags = Array.from(card.querySelectorAll('.tags li')).map(t => t.textContent).join(' ');
-
-			let match = freg.test(glyphs) || areg.test(glyphs) || freg.test(name) || areg.test(name) || areg.test(tags) || areg.test(desc);
-
-			if (match) {
-				card.classList.remove('hide');
-				visibleCount++;
-			} else {
-				card.classList.add('hide');
-				card.classList.remove('select');
+			if (e.key.length === 1 && /\S/.test(e.key)) {
+				this.#openDialog(true);
 			}
 		});
-
-		// Hide empty articles
-		document.querySelectorAll('#data-links article').forEach(article => {
-			const hasVisibleCards = article.querySelectorAll('li:not(.hide)').length > 0;
-			article.style.display = hasVisibleCards ? '' : 'none';
-		});
-
-		const status = document.getElementById('status');
-		if (status) status.textContent = visibleCount + ' of ' + this.cards.length + ' sources matching “' + this.search + '”';
-		this.show();
-		this.select(0);
-	},
-	select(i) {
-		let items = Array.from(document.querySelectorAll('#data-links .cards > li:not(.hide)'));
-		if (items.length === 0) return;
-
-		// Unselect all first
-		document.querySelectorAll('#data-links .cards > li.select').forEach(el => el.classList.remove('select'));
-
-		this.cardIdx = Math.max(0, Math.min(i, items.length - 1));
-		items.forEach((card, idx) => {
-			if (idx === this.cardIdx) {
-				card.classList.add('select');
-				card.scrollIntoView({block: 'center', behavior: 'smooth'});
-			}
-		});
-	},
-	next() { this.select(this.cardIdx + 1); },
-	prev() { this.select(this.cardIdx - 1); },
-	enter() {
-		let selected = document.querySelector('#data-links .cards > li.select a');
-		if (selected) {
-			window.open(selected.href, '_blank', 'noopener');
-		}
-	},
-	clear() {
-		// No longer needed
-	},
-	reset() {
-		this.search = '';
-		if(this.text) this.text.textContent = 'Type anywhere to search...';
-		this.hide();
-		this.cards.forEach(card => {
-			card.classList.remove('hide');
-			card.classList.remove('select');
-		});
-		document.querySelectorAll('#data-links article').forEach(article => {
-			article.style.display = '';
-		});
-		const status = document.getElementById('status');
-		if (status) status.textContent = this.cards.length + ' sources';
-	},
-	show() {
-		if (!this.element.open) this.element.show();
-	},
-	hide() {
-		// if (this.element.open) this.element.close();
 	}
-};
+}
 
-window.addEventListener('DOMContentLoaded', () => Filter.init());
-
-document.addEventListener('keydown', e => {
-	if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
-
-	switch (e.code) {
-		case 'Escape':
-			e.preventDefault();
-			return Filter.reset();
-		case 'Backspace':
-			e.preventDefault();
-			return Filter.backspace();
-		case 'Space':
-			if (Filter.search.length > 0) {
-				e.preventDefault();
-				Filter.add(' ');
-			}
-			break;
-		case 'ArrowRight':
-		case 'ArrowDown':
-			if (Filter.element.open) {
-				e.preventDefault();
-				Filter.next();
-			}
-			break;
-		case 'ArrowLeft':
-		case 'ArrowUp':
-			if (Filter.element.open) {
-				e.preventDefault();
-				Filter.prev();
-			}
-			break;
-		case 'Enter':
-		case 'NumpadEnter':
-			if (Filter.element.open) {
-				e.preventDefault();
-				Filter.enter();
-			}
-			break;
-		default:
-			if (e.altKey || e.ctrlKey || e.metaKey) return;
-			if (e.key.length === 1 && /[a-z0-9]/i.test(e.key)) {
-				Filter.add(e.key);
-			}
-			break;
-	}
-});
+new ResearchCatalog().init();
 </script>
 </body>
 </html>
