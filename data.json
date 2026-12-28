@@ -68,6 +68,21 @@
 			"class": []
 		},
 		{
+			"link": "/bible/",
+			"type": "Project",
+			"name": "Bible Examined",
+			"desc": "An indexed examination of biblical cruelty, violence, genital mutilation, slavery, religious persecution, bodily autonomy and contradictions.",
+			"glyphs": [
+				"B"
+			],
+			"tags": [
+				"bible",
+				"examination",
+				"contradictions"
+			],
+			"class": []
+		},
+		{
 			"link": "https://x.com/MrBang21",
 			"type": "Social",
 			"name": "@MrBang21",
@@ -3350,6 +3365,21 @@
 				"research",
 				"parenting",
 				"health"
+			],
+			"class": []
+		},
+		{
+			"link": "https://anticirc.com/",
+			"type": "Organization",
+			"name": "Anticirc",
+			"desc": "A platform for information and resources regarding non-therapeutic circumcision.",
+			"glyphs": [
+				"A",
+				"C"
+			],
+			"tags": [
+				"education",
+				"resources"
 			],
 			"class": []
 		},
